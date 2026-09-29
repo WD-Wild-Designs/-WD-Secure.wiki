@@ -1,7 +1,3 @@
-# Owner Guide
-
-**Short line:** [WD] Secure - Any land. Stays on your parcel. Flyers pass. Strangers leave.
-
 [WD] Secure is parcel security for any Second Life land. It detects the parcel type and locks features that would break that land's rules. The scan never leaves your parcel, so you can take ban lines down and let flyers pass. People who do not belong still get removed.
 
 ## 1. What this product is
