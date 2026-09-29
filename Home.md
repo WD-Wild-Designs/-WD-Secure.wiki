@@ -1,6 +1,7 @@
 # [WD] Secure
 
 Current release:<br> :green_circle: **v0.9.1** :green_circle:
+![release](https://img.shields.io/badge/dynamic/regex?url=https%3A%2F%2Fraw.githubusercontent.com%2FWD-Wild-Designs%2Fwd-secure-version%2Fmain%2Fwd-secure-version.txt&search=%5E(%5B0-9.]+)&replace=%241&label=release&color=green)
 
 **Short line:** [WD] Secure - Any land. Stays on your parcel. Flyers pass. Strangers leave.
 
