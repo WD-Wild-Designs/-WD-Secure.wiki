@@ -35,24 +35,24 @@ Back on the main menu, tap **Arm**.
 
 **Indicator color**
 
-* Red = Disarmed
-* Green = Armed
-* Orange = Armed, but this object cannot eject. Fix parcel or group rights.
-* Yellow = Lockdown. Mainland and private estate only. Emergency use only.
+* :red_circle:Red = Disarmed
+* :green_circle:Green = Armed
+* :orange_circle:Orange = Armed, but this object cannot eject. Fix parcel or group rights.
+* :yellow_circle:Yellow = Lockdown. Mainland and private estate only. Emergency use only.
 
 **Hover version color**
 
-* Green = this unit matches the current release
-* Red = an update is available
-* White = not checked yet
+* :green_circle:Green = this unit matches the current release
+* :red_circle:Red = an update is available
+* :white_circle:White = not checked yet
 
 ## 4. Strangers
 
 When someone not on a list enters a zone, the owner gets an arrival box:
 
-* **Visitor** = may stay
-* **Temp Visitor** = stay until they leave the region
-* **Restricted** = remove now
+* **Visitor** = Added so they can stay and come back anytime until you remove them in the access menu.
+* **Temp Visitor** = Safe to stay until they leave the region
+* **Restricted** = Booted, gone and will be removed if they try to come back until you remove them in the access menu.
 
 Household guests can also be added later under **Access**.
 
