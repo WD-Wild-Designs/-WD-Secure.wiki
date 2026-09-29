@@ -33,7 +33,7 @@ Until at least one zone exists, the system does not watch anyone.
 
 Back on the main menu, tap **Arm**.
 
-**Body color**
+**Indicator color**
 
 * Red = Disarmed
 * Green = Armed
