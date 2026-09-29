@@ -1,6 +1,7 @@
 # [WD] Secure
 
-Wild Designs. Current release **v0.9.1**.
+Wild Designs. 
+Current release **v0.9.1**.
 
 **Short line:** [WD] Secure - Any land. Stays on your parcel. Flyers pass. Strangers leave.
 
