@@ -45,7 +45,7 @@ It does not send random extra files. Only the names above.
 
 If the unit is already current, you get a Direct line that it is up to date. This Updater still deletes itself.
 
-If it cannot find a unit, the menu still opens. Tap Help for the notecard. Stand closer. Same region. Same owner. The unit must have Engine in it so it can answer.
+If it cannot find a unit, the menu still opens. Tap Help for the notecard. Move the Updater closer. Same region. Same owner. The unit must have Engine in it so it can answer.
 
 If you see "trying to illegally load script", the unit object must be Modify. Scripts stay Copy / No Modify / No Transfer.
 
