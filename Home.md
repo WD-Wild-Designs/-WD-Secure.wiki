@@ -4,8 +4,6 @@ Current release:<br> :green_circle: **v0.9.1** :green_circle:
 
 [WD] Secure is parcel security for any Second Life land. It detects the parcel type and locks features that would break that land's rules. The scan never leaves your parcel, so you can take ban lines down and let flyers pass. People who do not belong still get removed.
 
-It is a **security system, not a security orb**. It ships pre-assembled. Watch is **zones only**. The scan never leaves this parcel.
-
 ## Start here
 
 1. [Quick Start](Quick-Start) — rez, one zone, Arm
