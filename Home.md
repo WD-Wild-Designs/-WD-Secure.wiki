@@ -1,6 +1,6 @@
 # [WD] Secure
 
-Wild Designs. Current release **v0.9.1** :green_circle:
+Wild Designs. Current release :green_circle:**v0.9.1**:green_circle:
 
 **Short line:** [WD] Secure - Any land. Stays on your parcel. Flyers pass. Strangers leave.
 
