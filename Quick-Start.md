@@ -33,18 +33,18 @@ Until at least one zone exists, the system does not watch anyone.
 
 Back on the main menu, tap **Arm**.
 
-**Indicator color**
+**Indicator Color**
 
-* :red_circle:Red = Disarmed
-* :green_circle:Green = Armed
-* :orange_circle:Orange = Armed, but this object cannot eject. Fix parcel or group rights.
-* :yellow_circle:Yellow = Lockdown. Mainland and private estate only. Emergency use only.
+* :red_circle: Red = Disarmed
+* :green_circle: Green = Armed
+* :orange_circle: Orange = Armed, but this object cannot eject. Fix parcel or group rights.
+* :yellow_circle: Yellow = Lockdown. Mainland and private estate only. Emergency use only.
 
 **Hover version color**
 
-* :green_circle:Green = this unit matches the current release
-* :red_circle:Red = an update is available
-* :white_circle:White = not checked yet
+* :green_circle: Green = this unit matches the current release
+* :red_circle: Red = an update is available
+* :white_circle: White = not checked yet
 
 ## 4. Strangers
 
