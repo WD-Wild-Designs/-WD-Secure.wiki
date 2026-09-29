@@ -1,7 +1,6 @@
 # [WD] Secure
 
 Current release:<br> :green_circle: **v0.9.1** :green_circle:
-![release](https://img.shields.io/badge/dynamic/regex?url=https%3A%2F%2Fraw.githubusercontent.com%2FWD-Wild-Designs%2Fwd-secure-version%2Fmain%2Fwd-secure-version.txt&search=%5E(%5B0-9.]+)&replace=%241&label=release&color=green)
 
 [WD] Secure is parcel security for any Second Life land. It detects the parcel type and locks features that would break that land's rules. The scan never leaves your parcel, so you can take ban lines down and let flyers pass. People who do not belong still get removed.
 
