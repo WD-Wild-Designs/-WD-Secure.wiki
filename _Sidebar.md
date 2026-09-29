@@ -1,7 +1,9 @@
-**[WD] Secure v0.9.0**
+**[WD] Secure**
 
 * [Home](Home)
 * [Quick Start](Quick-Start)
 * [Owner Guide](Owner-Guide)
 * [Updater](Updater)
-* [Pack notes](Pack-Notes)
+* [Changelog](Changelog)
+
+Wild Designs. Current release is on [Home](Home).
