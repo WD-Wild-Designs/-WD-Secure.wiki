@@ -1,5 +1,3 @@
-# Updater
-
 This object updates an existing [WD] Secure unit. It is not the security system.
 
 Object name includes the release it carries, for example **[WD] Secure - Updater 0.9.1**. The number on the object is the script set inside it.
