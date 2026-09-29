@@ -1,5 +1,3 @@
-# Quick Start
-
 Rez the panel, add one zone, and Arm it. That is enough to protect the land. It detects the parcel type and locks features that would break Linden Home rules. The scan never leaves your parcel.
 
 **Short line:** [WD] Secure - Automatically detects the parcel type. Stays on your parcel. Flyers pass. Strangers leave.
