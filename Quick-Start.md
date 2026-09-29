@@ -1,6 +1,8 @@
-# Quick Start — [WD] Secure v0.9.0
+# Quick Start
 
-Get the system on, add one zone, and Arm it. That is enough to protect the land.
+Get the system on, add one zone, and Arm it. That is enough to protect the land. It detects the parcel type and locks features that would break Linden Home rules. The scan never leaves your parcel.
+
+**Short line:** [WD] Secure - Any land. Stays on your parcel. Flyers pass. Strangers leave.
 
 ## 1. Rez it
 
@@ -16,13 +18,15 @@ You do not add yourself. The owner is always a super admin.
 
 Tap **Zones**, then **Add**.
 
-**Range**  
+**Range**
+
 A sphere around the unit, clipped to this parcel.
 
-- Linden Home sizes: 20 to 200 m
-- Mainland and private estate: Full Parcel, Custom Size up to 4096 m, or 20 to 100 m buttons
+* Linden Home sizes: 20 to 200 m
+* Mainland and private estate: Full Parcel, Custom Size up to 4096 m, or 20 to 100 m buttons
 
-**Custom Zone**  
+**Custom Zone**
+
 Two boxes rez. Move **Lo** to the lowest left of the space. Move **Hi** to the highest right. Touch either box, tap **Save**, type a name.
 
 Until at least one zone exists, the system does not watch anyone.
@@ -33,42 +37,49 @@ Back on the main menu, tap **Arm**.
 
 **Body color**
 
-- Red = Disarmed
-- Green = Armed
-- Orange = Armed, but this object cannot eject. Fix parcel or group rights.
-- Yellow = Lockdown. Mainland and private estate only. Emergency use only.
+* Red = Disarmed
+* Green = Armed
+* Orange = Armed, but this object cannot eject. Fix parcel or group rights.
+* Yellow = Lockdown. Mainland and private estate only. Emergency use only.
 
 **Hover version color**
 
-- Green = this unit matches the current release
-- Red = an update is available
-- White = not checked yet
+* Green = this unit matches the current release
+* Red = an update is available
+* White = not checked yet
 
 ## 4. Strangers
 
 When someone not on a list enters a zone, the owner gets an arrival box:
 
-- **Visitor** = may stay
-- **Temp Visitor** = stay until they leave the region
-- **Restricted** = remove now
+* **Visitor** = may stay
+* **Temp Visitor** = stay until they leave the region
+* **Restricted** = remove now
 
 Household guests can also be added later under **Access**.
 
 ## 5. Useful extras
 
-**Get HUD**  
+**Get HUD**
+
 Wear **[WD] Secure: Owner HUD** on this region. Touch it for Menu or Stats.
 
-**Update**  
+**Update**
+
 On the panel main menu (not the HUD). Checks the current release. Owners get a shop link if the unit is behind.
 
-**Transfer**  
+**Transfer**
+
 On the panel main menu. Send Settings copies lists and zones to another [WD] Secure unit in this region. Same owner. Scripts stay on each unit.
 
-**Lockdown**  
+**Lockdown**
+
 Mainland and private estate only. Griefing defense. Do not leave it on. Use Arm for daily protection.
 
-**Linden Home**  
+**Linden Home**
+
 No Lockdown. No parcel ban list. No Full Parcel zone. Eject only. Range cap 200 m.
 
 Need more detail? Open the [Owner Guide](Owner-Guide).
+
+What changed in this release is on the [Changelog](Changelog).
