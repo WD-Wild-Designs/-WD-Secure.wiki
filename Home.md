@@ -6,10 +6,10 @@ Current release:<br> :green_circle: **v0.9.1** :green_circle:
 
 ## Start here
 
-1. [Quick Start](Quick-Start) — rez, one zone, Arm
-2. [Owner Guide](Owner-Guide) — full menus, roles, Linden Home rules
-3. [Updater](Updater) — load a new script set onto an existing unit
-4. [Changelog](Changelog) — what changed in this release
+1. [Quick Start](Quick-Start) — How to get the system up and working quickly.
+2. [Owner Guide](Owner-Guide) — Learn about the detailed working of the system.
+3. [Updater](Updater) — What the Updater is and how it works.
+4. [Changelog](Changelog) — All changes made in this version.
 
 ## Locked product copy
 
@@ -19,11 +19,11 @@ Current release:<br> :green_circle: **v0.9.1** :green_circle:
 
 | Piece | Perms |
 | --- | --- |
-| Object / linkset | Modify / Copy / No Transfer |
+| Panels | Modify / Copy / No Transfer |
 | Scripts | Copy / No Modify / No Transfer |
-| Menu HUD object inside the unit | Copy / No Modify / Transfer |
+| Menu HUD object inside the unit | Copy / No Modify / No Transfer |
 
-Modify on the object is required so the Updater can load new scripts. **Do not deed the unit to a group.** Set it to the parcel group only.
+**Do not deed the unit to a group.** Set it to the parcel group only.
 
 The Menu HUD inside the unit is Transfer so Get HUD can give it. The Owner HUD in the product folder stays No Transfer.
 
