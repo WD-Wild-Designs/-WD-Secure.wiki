@@ -16,7 +16,7 @@ It is a security system, not a security orb. It ships pre-assembled.
 
 ## 2. What ships in the box
 
-[WD] Secure arrives ready to rez. You do not assemble scripts, markers, or prims.
+[WD] Secure arrives ready to rez.
 
 **Permissions**
 
@@ -25,16 +25,13 @@ It is a security system, not a security orb. It ships pre-assembled.
 
 Modify on the object is required so the Updater can load new scripts. Do not deed the unit to a group. Set it to the parcel group only.
 
-**Inside the unit (already installed)**
+**Inside the unit**
 
 - Engine, Console, Access, and Check scripts
 - WD Zone Lo and WD Zone Hi marker objects
 - [WD] Secure: Owner HUD and [WD] Secure: Menu HUD objects
 
 **Also in the product folder**
-
-- [WD] Secure: Owner HUD
-- [WD] Secure - Updater 0.9.0
 - This owner guide
 
 Object / chat label: `[WD] Secure` or `[WD] Secure: Feature`
@@ -48,7 +45,7 @@ Object / chat label: `[WD] Secure` or `[WD] Secure: Feature`
 5. You do not need to add yourself. The owner is always a super admin.
 6. Arm the system when you are ready.
 
-**Color on the unit body**
+**Color on the indicator**
 
 - Red = Disarmed
 - Green = Armed
