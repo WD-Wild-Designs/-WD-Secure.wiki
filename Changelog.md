@@ -1,5 +1,3 @@
-# Changelog
-
 ## This release
 
 Temp Visitor now lasts until midnight SLT. They can leave and come back the same day. Remove them under Access if you want them gone sooner.
