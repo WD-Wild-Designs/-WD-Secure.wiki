@@ -1,31 +1,33 @@
 # [WD] Secure
 
-Wild Designs. Current release **v0.9.0**.
+Current release:<br> :green_circle: **v0.9.2** :green_circle:
 
-**Short line:** [WD] Secure - Mainland protection without the need for ban lines.
+[WD] Secure watches your land. It can tell what kind of parcel you are on. It turns off tools that would break that land's rules.
 
-[WD] Secure watches the parcel, warns first, then sends only the people who do not belong. Neighbors and flyers keep their airspace. You keep your land.
+The scan stays on your parcel. You can take ban lines down. Flyers can pass over. People who do not belong still get asked to leave, then they are sent away.
 
-It is a **security system**. It ships ready to rez. Watch is **zones only**. The scan never leaves the parcel.
+A fresh approach to security in Second Life. Security Panels by Wild Designs.
+
+Panels are made to look like decor, so they can sit in a home or yard and still watch the land.
+
+It comes ready to rez. It only watches **zones you add**. Until you add a zone, it does not watch anyone.
 
 ## Start here
 
-1. [Quick Start](Quick-Start) — rez, one zone, Arm
-2. [Owner Guide](Owner-Guide) — full menus, roles, Linden Home rules
-3. [Updater](Updater) — load a new script set onto an existing unit
-
-## Locked product copy
-
-[WD] Secure is built for mainland parcel owners who want strangers out of their space without throwing up ban lines. Ban lines punish everyone who flies over. [WD] Secure watches the parcel, a range, or a custom box, warns first, then sends only the people who do not belong. Neighbors and flyers keep their airspace. You keep your land.
+1. [Quick Start](Quick-Start) — Rez it, add one zone, Arm it.
+2. [Owner Guide](Owner-Guide) — Every menu, list, and rule.
+3. [Updater](Updater) — How to load new scripts onto a unit you already own.
+4. [Changelog](Changelog) — What changed in this release.
 
 ## Sold permissions
 
 | Piece | Perms |
-|---|---|
-| Object / linkset | Modify / Copy / No Transfer |
+| --- | --- |
+| Panel / linkset | Modify / Copy / No Transfer |
 | Scripts | Copy / No Modify / No Transfer |
+| Owner HUD | Copy / No Modify / No Transfer |
 
-Modify on the object is required so the Updater can load new scripts. **Do not deed the unit to a group.** Set it to the parcel group only.
+**Do not deed the unit to a group.** Set it to the parcel group only.
 
 ## Object / chat label
 
@@ -33,9 +35,10 @@ Modify on the object is required so the Updater can load new scripts. **Do not d
 
 ## What this version does not do
 
-- Add by key / username is present but not the reliable path
-- `/77 menu` only reaches 20 m (use the HUD across the region)
-- No region-wide scan (parcel only)
-- Housing cannot leave the region
-- No object return
-- Lockdown is not available on Linden Home
+* Adding by key or username works, but Add Near and the arrival box are the sure ways
+* It does not scan the whole region. Parcel only
+* Transfer stays in this region
+* It does not return objects
+* Lockdown is not on Linden Home
+* The parcel ban list is never used on Linden Home
+* New zones cannot be made between 400 m and 2000 m on Linden Home
