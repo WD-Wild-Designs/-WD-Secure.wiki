@@ -25,15 +25,11 @@ Pick only the one you want to update.
 * WD_Secure_Access
 * WD_Secure_Check
 
-It does not load Version. It does not send a staff HUD.
-
 ## What it gives if those objects are in this Updater
 
 * WD Zone Lo
 * WD Zone Hi
 * [WD] Secure: Owner HUD
-
-It does not send random extra files.
 
 ## What it does
 
