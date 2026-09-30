@@ -1,6 +1,6 @@
 This object updates an existing [WD] Secure unit. It is not the security system.
 
-Object name includes the release it carries, for example **[WD] Secure - Updater 0.9.1**. The number on the object is the script set inside it.
+The object name includes the script set it carries, for example **[WD] Secure - Updater 0.9.2**.
 
 ## How to use it
 
@@ -12,11 +12,11 @@ Object name includes the release it carries, for example **[WD] Secure - Updater
 
 ## More than one system on the sim
 
-The pick list can show several units. Each button is that unit's name plus the version it answered with, for example `Wall Clock 0.9.1`.
+The pick list can show several units. Each button is that unit's name plus the version it answered with.
 
-Read the version on the button before you tap it. That is the version installed on that system right now.
+Read the version on the button before you tap it.
 
-Pick only the one you want to update. The others are left alone.
+Pick only the one you want to update.
 
 ## What it loads
 
@@ -24,28 +24,28 @@ Pick only the one you want to update. The others are left alone.
 * WD_Secure_Console
 * WD_Secure_Access
 * WD_Secure_Check
-* WD_Secure_Version only if present, and it is loaded stopped
+
+It does not load Version. It does not send a staff HUD.
 
 ## What it gives if those objects are in this Updater
 
 * WD Zone Lo
 * WD Zone Hi
 * [WD] Secure: Owner HUD
-* [WD] Secure: Menu HUD
 
-It does not send random extra files. Only the names above.
+It does not send random extra files.
 
 ## What it does
 
-* Loads those scripts if the version is old
+* Loads those scripts if the unit is old
 * Removes stored objects in the scripted prim (markers and HUDs only, not scripts)
-* Sends fresh Lo, Hi, and HUD objects
+* Sends fresh Lo, Hi, and Owner HUD objects if they are missing
 * Lists and zones stay
 * This Updater deletes itself when it is done
 
-If the unit is already current, you get a Direct line that it is up to date. This Updater still deletes itself.
+If the unit is already current, and it already has markers and the Owner HUD, you get a local line that it is up to date. This Updater still deletes itself.
 
-If it cannot find a unit, the menu still opens. Tap Help for the notecard. Move the Updater closer. Same region. Same owner. The unit must have Engine in it so it can answer.
+If it cannot find a unit, the menu still opens. Tap Help. Move the Updater closer. Same region. Same owner. The unit must have Engine in it so it can answer.
 
 If you see "trying to illegally load script", the unit object must be Modify. Scripts stay Copy / No Modify / No Transfer.
 
