@@ -1,5 +1,3 @@
-# [WD] Secure Owner Guide
-
 [WD] Secure watches land you own. It can tell if you are on mainland, a private estate, or Linden Home. It turns off tools that would break that land's rules.
 
 The scan stays on your parcel. You can take ban lines down. Flyers can pass over. People who do not belong still get a warning, then they are sent away.
