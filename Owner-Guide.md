@@ -1,3 +1,5 @@
+# [WD] Secure Owner Guide
+
 [WD] Secure watches land you own. It can tell if you are on mainland, a private estate, or Linden Home. It turns off tools that would break that land's rules.
 
 The scan stays on your parcel. You can take ban lines down. Flyers can pass over. People who do not belong still get a warning, then they are sent away.
@@ -36,7 +38,7 @@ The panel is ready to rez. You do not put scripts together.
 
 Do not deed the unit to a group. Set it to the parcel group only.
 
-**Already inside the unit**
+**Already inside the panel**
 
 * Engine, Console, Access, and Check scripts
 * WD Zone Lo and WD Zone Hi
@@ -128,19 +130,6 @@ Help lines are short so the first touch does not overflow.
 * Stats (Owner, Leader, Director)
 * Update (Owner / Leader)
 * Transfer (Owner / Leader)
-
-Short help on the menu:
-
-* Update: Check for a newer version.
-* Transfer: Copy zones and lists to another panel.
-* Options: Warn, hover, visible, remove mode.
-* Get HUD: Owner Menu HUD
-* Stats: Version, region, zones, lists.
-* Zones: Add, list, rename, delete.
-* Arm: Turn the system on.
-* Disarm: Turn the system off.
-* Lockdown: Emergency only.
-* Access: List, add, or remove members.
 
 ## 6. Arm, Disarm, Lockdown
 
@@ -242,6 +231,8 @@ Custom Zone: Two boxes rez. Move Lo to the lowest left. Move Hi to the highest r
 
 Full Parcel is not on Linden Home. Parcel zones keep the live parcel name. You cannot rename those.
 
+The zone list in chat starts with Zone List:.
+
 **Custom Zone save**
 
 When Save works you get:
@@ -268,15 +259,11 @@ Directors, Leaders, and the owner can open Access.
 
 **List**
 
-Prints names in local chat with profile links.
+Prints names in local chat. Each name is a profile link.
 
 **Remove**
 
-You get:
-
-Current members of [Role] are below. Use the number next to a name to remove that person.
-
-Then a numbered list. Type the number. Confirm Remove.
+The list prints, then a box asks for the number. Type the number. Confirm Remove.
 
 If you remove a Leader or Director, that person also gets an IM.
 
@@ -302,7 +289,11 @@ The stranger gets a warning IM with the seconds left, unless Lockdown is on.
 
 **Enter / leave**
 
-Local chat to Owner, Leaders, and Directors who are on this parcel.
+Local chat to Owner, Leaders, and Directors who are on this parcel. These lines do not start with the product name.
+
+Display Name [username] has entered [zone].
+
+Display Name [username] has left [zone].
 
 **Region restart**
 
@@ -357,7 +348,7 @@ Forced on Linden Home:
 
 Tap Stats on the panel or on the Owner HUD.
 
-You get version, region, estate, FPS, dilation, avatar count, last restart, zone count, and list counts.
+Chat starts with Stats:. You get version, region, estate, FPS, dilation, avatar count, last restart, zone count, and list counts.
 
 ## 15. HUD
 
@@ -365,7 +356,7 @@ You get version, region, estate, FPS, dilation, avatar count, last restart, zone
 
 Get HUD gives this to the owner only. Leaders and Directors do not get a HUD.
 
-Wear it on the same region as the unit. Touch it. Buttons: Menu, Stats, Close.
+Wear it on the same region as the panel. Touch it. Buttons: Menu, Stats, Close.
 
 Update is not on the HUD. Use the panel Update button.
 
@@ -383,23 +374,23 @@ Yours: # [Current]
 
 or Yours: # [Needs Update]
 
-If the unit is behind, the owner also gets a shop maps line and a teleport window to Papaya Grove. A Leader is asked to tell the owner.
+If the panel is behind, the owner also gets a shop maps line and a teleport window to Papaya Grove. A Leader is asked to tell the owner.
 
-The unit also checks about every 3 hours. Hover turns red when a newer release exists.
+The panel also checks about every 3 hours. Hover turns red when a newer release exists.
 
 ## 17. Transfer
 
 Owner and Leader. Panel button: Transfer.
 
-Send Settings copies lists, zones, and options to another [WD] Secure unit.
+Send Settings copies lists, zones, and options to another [WD] Secure panel.
 
 Rules:
 
 * Same owner
 * Same region
-* The other unit must already be a [WD] Secure unit
+* The other panel must already be a [WD] Secure panel
 * Scripts are not copied
-* Each unit keeps its own version
+* Each panel keeps its own version
 
 Housing is retired. The button name is Transfer.
 
@@ -407,9 +398,9 @@ Housing is retired. The button name is Transfer.
 
 See the [Updater](Updater) page.
 
-Rez it on the ground next to your unit. Do not wear it to update. Lists and zones stay. The Updater deletes itself when it is done.
+Rez it on the ground next to your panel. Do not wear it to update. Lists and zones stay. The Updater deletes itself when it is done.
 
-Same owner. Do not deed the unit. The unit must be Modify.
+Same owner. Do not deed the panel. The panel must be Modify.
 
 ## 19. Colors and rights
 
@@ -435,5 +426,5 @@ Eject works when you own the parcel, or the object is set to the parcel group an
 3. Tap Arm.
 4. When a stranger arrives, pick Visitor, Temp Visitor, or Restricted.
 5. Use Lockdown only while griefing is happening, then turn it off.
-6. Wear the Owner HUD when you are on the region but not next to the unit.
+6. Wear the Owner HUD when you are on the region but not next to the panel.
 7. Tap Update if hover turns red.
