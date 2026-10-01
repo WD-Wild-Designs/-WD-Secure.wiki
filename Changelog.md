@@ -1,5 +1,3 @@
-# Changelog
-
 ## This release
 
 Enter and leave notes no longer start with the product name. They stay one line:
