@@ -60,6 +60,12 @@ When someone not on a list walks into a zone, the owner gets a box:
 * **Temp Visitor** = they may stay until midnight SLT. They can leave and come back that same day. Remove them under Access if you want them gone sooner
 * **Restricted** = they are sent away now and stay blocked until you take them off Restricted
 
+Enter and leave notes look like this. They do not start with the product name:
+
+Display Name [username] has entered [zone].
+
+Display Name [username] has left [zone].
+
 ## 5. Extra tools
 
 **Get HUD**
