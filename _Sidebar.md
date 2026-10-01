@@ -6,4 +6,4 @@
 * [Updater](Updater)
 * [Changelog](Changelog)
 
-Wild Designs. Current release is on [Home](Home).
+Wild Designs
