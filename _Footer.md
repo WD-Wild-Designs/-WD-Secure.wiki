@@ -1,1 +1,1 @@
-Wild Designs · [WD] Secure v0.9.2 · [Home](Home)
+Wild Designs · [WD] Secure v1.0.1 · [Home](Home)
