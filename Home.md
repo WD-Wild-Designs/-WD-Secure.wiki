@@ -1,6 +1,6 @@
 # [WD] Secure
 
-Current release:<br> :green_circle: **v0.9.2** :green_circle:
+Current release:<br> :green_circle: **v1.0.1** :green_circle:
 
 [WD] Secure watches your land. It can tell what kind of parcel you are on. It turns off tools that would break that land's rules.
 
@@ -32,6 +32,8 @@ It comes ready to rez. It only watches **zones you add**. Until you add a zone, 
 ## Object / chat label
 
 `[WD] Secure` or `[WD] Secure: Feature`
+
+Enter and leave notes do not repeat the product name. Menus still do.
 
 ## What this version does not do
 
