@@ -20,15 +20,14 @@ Pick only the one you want to update.
 
 ## What it loads
 
-* WD_Secure_Engine
-* WD_Secure_Text
-* WD_Secure_Console
 * WD_Secure_Access
 * WD_Secure_Check
-* WD_Secure_Visits
+* WD_Secure_Console
+* WD_Secure_Engine
 * WD_Secure_Options
-
-It does not load Version. It does not send a staff HUD.
+* WD_Secure_Text
+* WD_Secure_Version
+* WD_Secure_Visits
 
 ## What it gives if those objects are in this Updater
 
@@ -49,8 +48,6 @@ It does not send random extra files.
 If the panel is already current, and it already has markers and the Owner HUD, you get a local line that it is up to date. This Updater still deletes itself.
 
 If it cannot find a panel, the menu still opens. Tap Help. Move the Updater closer. Same region. Same owner.
-
-If you see "trying to illegally load script", the panel must be Modify. Scripts stay Copy / No Modify / No Transfer.
 
 ## What you will see
 
