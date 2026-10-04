@@ -16,8 +16,6 @@ You do not add yourself. The owner is always in charge.
 
 Tap **Zones**, then **Add**.
 
-A help note prints in local chat. It covers Range and Custom Zone.
-
 **Range**
 
 A ball of space around the panel. It still stays on this parcel.
@@ -41,16 +39,16 @@ Go back to the main menu. Tap **Arm**.
 
 **Panel color**
 
-* :red_circle: Red = Off (Disarmed)
-* :green_circle: Green = On (Armed)
-* :orange_circle: Orange = Armed, but this object cannot eject. Fix parcel or group rights.
-* :yellow_circle: Yellow = Lockdown. Mainland and private estate only. Emergency use only.
+* Red = Off (Disarmed)
+* Green = On (Armed)
+* Orange = Armed, but this object cannot eject. Fix parcel or group rights
+* Yellow = Lockdown. Mainland and private estate only. Emergency use only
 
 **Hover color**
 
-* :green_circle: Green = this unit is current
-* :red_circle: Red = an update is ready
-* :white_circle: White = it has not checked yet
+* Green = this unit is current
+* Red = an update is ready
+* White = it has not checked yet
 
 ## 4. Strangers
 
@@ -62,23 +60,33 @@ When someone not on a list walks into a zone, the owner gets a box:
 
 Enter and leave notes look like this. They do not start with the product name:
 
-Display Name [username] has entered [zone].
+Display Name (username) has entered [zone].
 
-Display Name [username] has left [zone].
+Display Name (username) has left [zone].
+
+The whole name is one profile link.
 
 ## 5. Extra tools
 
+**Visits**
+
+Owner and Leader. On the main menu. Last 40 enters. Staff are not logged. Times are SLT. List prints in local chat. Clear erases the log.
+
 **Get HUD**
 
-Owner only. Wear **[WD] Secure: Owner HUD** on this region. Touch it for Menu or Stats.
+On Options. Owner only. Wear **[WD] Secure: Owner HUD** on this region. Touch it for Menu or Stats.
 
 **Update**
 
-On the panel menu, not the HUD. Checks for a newer release. Owners get a shop teleport if the unit is behind.
+On the main menu, not the HUD. Owner and Leader. Owners get a shop teleport if the unit is behind.
 
 **Transfer**
 
-Copies lists and zones to another [WD] Secure unit in this region. Same owner. Scripts stay on each unit.
+On Options. Copies lists, zones, and the visitor log to another [WD] Secure unit in this region. Same owner. Scripts stay on each unit.
+
+**Help**
+
+Last button on each menu. Opens this wiki. It does not print a guide in local chat.
 
 **Lockdown**
 
