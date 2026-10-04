@@ -1,6 +1,6 @@
 # [WD] Secure
 
-Current release:<br> :green_circle: **v1.0.1** :green_circle:
+Current release:<br> :green_circle: **v1.5.0** :green_circle:
 
 [WD] Secure watches your land. It can tell what kind of parcel you are on. It turns off tools that would break that land's rules.
 
@@ -33,10 +33,11 @@ It comes ready to rez. It only watches **zones you add**. Until you add a zone, 
 
 `[WD] Secure` or `[WD] Secure: Feature`
 
-Enter and leave notes do not repeat the product name. Menus still do.
+Enter and leave notes do not repeat the product name. Names look like Display Name (username).
 
 ## What this version does not do
 
+* The visit log keeps 40 lines. It does not export a file
 * Adding by key or username works, but Add Near and the arrival box are the sure ways
 * It does not scan the whole region. Parcel only
 * Transfer stays in this region
