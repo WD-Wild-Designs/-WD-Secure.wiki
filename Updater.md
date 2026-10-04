@@ -1,6 +1,6 @@
 This object updates an existing [WD] Secure panel. It is not the panel.
 
-The object name includes the script set it carries, for example **[WD] Secure - Updater 1.0.1**.
+Object name: **[WD] Secure - Updater 1.5.0**
 
 ## How to use it
 
@@ -21,9 +21,12 @@ Pick only the one you want to update.
 ## What it loads
 
 * WD_Secure_Engine
+* WD_Secure_Text
 * WD_Secure_Console
 * WD_Secure_Access
 * WD_Secure_Check
+* WD_Secure_Visits
+* WD_Secure_Options
 
 It does not load Version. It does not send a staff HUD.
 
@@ -40,7 +43,7 @@ It does not send random extra files.
 * Loads those scripts if the panel is old
 * Removes stored objects in the scripted prim (markers and HUDs only, not scripts)
 * Sends fresh Lo, Hi, and Owner HUD objects if they are missing
-* Lists and zones stay
+* Lists, zones, and the visitor log stay
 * This Updater deletes itself when it is done
 
 If the panel is already current, and it already has markers and the Owner HUD, you get a local line that it is up to date. This Updater still deletes itself.
