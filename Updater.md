@@ -18,18 +18,18 @@ Read the version on the button before you tap it.
 
 Pick only the one you want to update.
 
-## What it loads
+## Scripts it updates
 
-* WD_Secure_Access
-* WD_Secure_Check
-* WD_Secure_Console
-* WD_Secure_Engine
-* WD_Secure_Options
-* WD_Secure_Text
-* WD_Secure_Version
-* WD_Secure_Visits
+* WD_Secure_Access.lsl
+* WD_Secure_Check.lsl
+* WD_Secure_Console.lsl
+* WD_Secure_Engine.lsl
+* WD_Secure_Options.lsl
+* WD_Secure_Text.lsl
+* WD_Secure_Version.lsl
+* WD_Secure_Visits.lsl
 
-## What it gives if those objects are in this Updater
+## What objects it deletes and loads the updated version objects
 
 * WD Zone Lo
 * WD Zone Hi
