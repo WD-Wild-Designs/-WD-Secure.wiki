@@ -38,9 +38,11 @@ Do not deed the unit to a group. Set it to the parcel group only.
 
 **Already inside the panel**
 
-* Engine, Console, Access, and Check scripts
+* Engine, Text, Console, Access, Check, Visits, and Options
 * WD Zone Lo and WD Zone Hi
 * [WD] Secure: Owner HUD
+
+Text draws hover text and panel color. Engine watches the land.
 
 **Also in the product folder**
 
@@ -84,11 +86,11 @@ Every menu. Get HUD.
 
 **Leader**
 
-Zones, Options, Access, Arm, Disarm, Lockdown (not Linden Home), Update, Transfer, Stats. No HUD.
+Zones, Options, Access, Arm, Disarm, Lockdown (not Linden Home), Visits, Update, Transfer, Stats. No HUD.
 
 **Director**
 
-Arm, Disarm, Lockdown (not Linden Home), Access, Stats. No Zones. No Options. No Update. No Transfer. No HUD.
+Arm, Disarm, Lockdown (not Linden Home), Access, Stats. No Zones. No Options. No Visits. No Update. No Transfer. No HUD.
 
 **Visitor**
 
@@ -104,30 +106,29 @@ Sent away at once. Stays on the list. On mainland or private estate they can als
 
 Only the owner and Leaders can edit the Leader list. Directors can edit Director, Visitor, Temp Visitor, and Restricted.
 
+**Group tag**
+
+Options can treat people who wear the panel's group as Visitor, Director, or Leader. Default is Visitor. Off means the group tag does nothing. The owner sets this.
+
 ## 5. Main menu
 
 Touch the panel, or wear the Owner HUD on the same region.
 
-The welcome line uses your display name.
-
-You will see:
-
-* Armed: ON or Armed: OFF
-* Zones: N [Secured] or Zones: N [Not Secure!]
-
-Help lines are short so the first touch does not overflow.
+The menu title is `[WD] Secure`. Help lines are on this wiki, not in the box. Tap **Help** to open the matching page.
 
 **Buttons you may see**
 
-* Zones (Owner / Leader)
-* Arm or Disarm
-* Lockdown (hidden on Linden Home)
 * Access
 * Options (Owner / Leader)
-* Get HUD (owner only)
-* Stats (Owner, Leader, Director)
+* Help
+* Visits (Owner / Leader)
 * Update (Owner / Leader)
-* Transfer (Owner / Leader)
+* Stats
+* Arm or Disarm
+* Zones (Owner / Leader)
+* Lockdown (hidden on Linden Home)
+
+Get HUD and Transfer are on Options, not here.
 
 ## 6. Arm, Disarm, Lockdown
 
@@ -137,7 +138,7 @@ The system watches your zones. A person who is not allowed gets a warning IM. Af
 
 **Disarm**
 
-Enter and leave notes can still print to staff on the parcel. Removal is off.
+Enter and leave notes can still print to staff on the parcel. Removal is off. Visits still log enters.
 
 **Lockdown** (mainland and private estate only)
 
@@ -162,35 +163,27 @@ Use Arm for normal days.
 
 Owner and Leaders only. The page changes to match the land.
 
-**Shared lines**
+**Lines you will see**
 
-* Warn: current seconds [15s minimum]
-* Hover Text: ON or OFF
-* Orb Visible: ON or OFF (shows or hides the panel body)
-* Estate name, or the words Linden Home
-
-**Linden Home also shows locked**
-
-* Remove Mode: Eject only
-* Parcel Ban List: Off
-* Send Home: Off
-* Full Parcel Zone: Off
-
-**Mainland / private also shows**
-
-* Remove Mode: Eject or Teleport home
-* Parcel Ban List: ON or OFF
-* Send Home: On or Off
-* Full Parcel Zone: On
+* Warn: current seconds
+* Remove: Eject, Teleport home, or Linden Homes Rule
+* Hover and Visible: ON or OFF
+* Parcel ban: ON, OFF, or Linden Homes Rule
+* Group tag: Visitor, Director, Leader, or Off
 
 **Buttons**
 
 * Warn +5 / Warn -5 (floor is 15 seconds)
 * Use Eject / Use TP Home (not on Linden Home)
-* Hover On / Hover Off
-* Invisible / Visible
 * Land Ban On / Land Ban Off (not on Linden Home)
+* Hover On / Hover Off
+* Group Tag (owner only). Cycles Visitor, Director, Leader, Off
+* Get HUD (owner only)
+* Transfer
+* Help
 * Back
+
+Visits and Update are on the main menu, not here.
 
 Warn time is how long a stranger has after the warning IM. Lockdown ignores warn time.
 
@@ -198,34 +191,22 @@ Warn time is how long a stranger has after the warning IM. Lockdown ignores warn
 
 Owner and Leaders only.
 
-The first line is:
+The menu shows how many zones are saved. Buttons: Back, Add, List, Rename, Delete, Help.
 
-The system won't watch if you don't have any zones created.
-
-Then:
-
-* Zones saved: N
-* Rename: Change the name of a current zone.
-* Delete: Completely remove any of your zones.
-* Add: Create a new Range or Custom Zone
-* List: Display a list with the names and numbers of the zones.
-
-On Linden Home only:
-
-Linden Land: send-home off, no parcel ban list, no full parcel zone.
+Until you add a zone, the system does not watch anyone.
 
 **Add**
 
-Help prints in local chat only. No IM.
+Buttons: Back, Range, Custom Zone, Help.
 
-Range: Pick a size in meters. It stays on this parcel. Most Linden Homes are fine at 100 m or more. Name it, then submit.
+Range: pick a size in meters. It stays on this parcel. Name it, then submit.
 
-Custom Zone: Two boxes rez. Move Lo to the lowest left. Move Hi to the highest right. Touch either box, tap Save, type a name.
+Custom Zone: two boxes rez. Move Lo to the lowest left. Move Hi to the highest right. Touch either box, tap Save, type a name.
 
 **Range sizes**
 
 * Linden Home: 20, 40, 60, 80, 100, 120, 140, 160, 180, 200 meters
-* Mainland / private: Full Parcel, Custom Size up to 4096 m, then 20 through 100
+* Mainland / private: Full Parcel, Custom Size up to 4096 m, then 20, 30, 40, 50, 60, 80, 100
 
 Full Parcel is not on Linden Home. Parcel zones keep the live parcel name. You cannot rename those.
 
@@ -255,6 +236,8 @@ Directors, Leaders, and the owner can open Access.
 * Temp Visitor [N] = Stay until midnight SLT
 * Restricted [N] = Instant remove. Stays on the list
 
+Help opens this section.
+
 **List**
 
 Prints names in local chat. Each name is a profile link.
@@ -273,7 +256,35 @@ Picks someone within 20 m.
 
 Paste a UUID or a username. This path is weaker. Use Add Near or the arrival box when you can.
 
-## 10. Arrival box
+## 10. Visits
+
+Owner and Leader only. Button is on the main menu.
+
+The panel keeps a short log of who entered a zone. It is for your parcel. It is not a report service.
+
+**What is logged**
+
+* Last 40 enters. The oldest line drops off
+* Staff are not logged. Owner, Leader, and Director are skipped
+* Visitors, Temp Visitors, and people not on a list are logged
+* A line is saved on enter. Walking from one zone to another does not add a second line
+* Times are SLT
+* The log stays if you disarm. It stays across a region restart
+
+**Buttons**
+
+* List: prints the log in local chat, newest first
+* Clear: asks first, then erases the log
+* Help: opens this guide
+* Back
+
+Each name is one profile link: Display Name (username).
+
+Stats shows the Visitor Log count.
+
+Transfer copies this log with the other lists.
+
+## 11. Arrival box
 
 When the system is Armed and someone not on a list enters a zone, only the owner gets a box.
 
@@ -281,17 +292,21 @@ When the system is Armed and someone not on a list enters a zone, only the owner
 * Temp Visitor = stay until midnight SLT
 * Restricted = send them away now and keep them on Restricted
 
-The stranger gets a warning IM with the seconds left, unless Lockdown is on.
+The stranger gets a warning IM. It names the parcel and the seconds left, unless Lockdown is on.
 
-## 11. Notices
+If they are already Restricted, the IM says they are not permitted on that parcel and will be removed if they enter again.
+
+## 12. Notices
 
 **Enter / leave**
 
 Local chat to Owner, Leaders, and Directors who are on this parcel. These lines do not start with the product name.
 
-Display Name [username] has entered [zone].
+Display Name (username) has entered [zone].
 
-Display Name [username] has left [zone].
+Display Name (username) has left [zone].
+
+The whole name is one profile link.
 
 **Region restart**
 
@@ -307,11 +322,7 @@ IM only, to the person who is not allowed.
 
 Owner box, grid-wide.
 
-**Add Zone help**
-
-Local chat only.
-
-## 12. Hover text
+## 13. Hover text
 
 When Hover is ON you see version, armed state, parcel, zones, region, last restart, FPS, dilation, and avatar count.
 
@@ -327,7 +338,7 @@ Hover Off clears the text. Invisible makes the panel body see-through. Hover can
 
 On Linden Home, hover shows for about 20 seconds after you click the panel.
 
-## 13. Linden Home rules
+## 14. Linden Home rules
 
 The product finds Linden Home on its own.
 
@@ -342,27 +353,27 @@ Forced on Linden Home:
 * No new zones between 400 m and 2000 m
 * Watch ignores that height band
 
-## 14. Stats
+## 15. Stats
 
 Tap Stats on the panel or on the Owner HUD.
 
-Chat starts with Stats:. You get version, region, estate, FPS, dilation, avatar count, last restart, zone count, and list counts.
+Chat starts with Stats:. You get version, region, estate, FPS, dilation, avatar count, last restart, zone count, list counts, and Visitor Log count.
 
-## 15. HUD
+## 16. HUD
 
 **[WD] Secure: Owner HUD**
 
-Get HUD gives this to the owner only. Leaders and Directors do not get a HUD.
+Get HUD is on Options. It gives this to the owner only. Leaders and Directors do not get a HUD.
 
 Wear it on the same region as the panel. Touch it. Buttons: Menu, Stats, Close.
 
-Update is not on the HUD. Use the panel Update button.
+Update is not on the HUD. Visits is not on the HUD. Use the panel main menu.
 
 The HUD does not hold the security scripts. There is no Staff HUD.
 
-## 16. Update check
+## 17. Update check
 
-Owner and Leader. Panel button: Update.
+Owner and Leader. Main menu button: Update.
 
 You get:
 
@@ -372,15 +383,15 @@ Yours: # [Current]
 
 or Yours: # [Needs Update]
 
-If the panel is behind, the owner also gets a shop maps line and a teleport window to Papaya Grove. A Leader is asked to tell the owner.
+If the panel is behind, the owner also gets a shop maps line and a teleport window to Mordreds Crossing 195/112/2051. A Leader is asked to tell the owner.
 
 The panel also checks about every 3 hours. Hover turns red when a newer release exists.
 
-## 17. Transfer
+## 18. Transfer
 
-Owner and Leader. Panel button: Transfer.
+Owner and Leader. Options button: Transfer.
 
-Send Settings copies lists, zones, and options to another [WD] Secure panel.
+Send Settings copies lists, zones, options, and the visitor log to another [WD] Secure panel.
 
 Rules:
 
@@ -392,15 +403,15 @@ Rules:
 
 Housing is retired. The button name is Transfer.
 
-## 18. Updater
+## 19. Updater
 
 See the [Updater](Updater) page.
 
-Rez it on the ground next to your panel. Do not wear it to update. Lists and zones stay. The Updater deletes itself when it is done.
+Rez it on the ground next to your panel. Do not wear it to update. Lists, zones, and the visitor log stay. The Updater deletes itself when it is done.
 
 Same owner. Do not deed the panel. The panel must be Modify.
 
-## 19. Colors and rights
+## 20. Colors and rights
 
 * Red = Disarmed
 * Green = Armed
@@ -409,20 +420,22 @@ Same owner. Do not deed the panel. The panel must be Modify.
 
 Eject works when you own the parcel, or the object is set to the parcel group and that group can eject.
 
-## 20. What this version does not do
+## 21. What this version does not do
 
+* The visit log is 40 lines. It does not export a file
 * Add by key or username is the weaker add path
 * No region-wide scan
 * Transfer stays in this region
 * No object return
 * Lockdown is not on Linden Home
 
-## 21. Daily use
+## 22. Daily use
 
 1. Add your zones.
-2. Add household people as Visitors.
+2. Add household people as Visitors, or set Group Tag if your group should be allowed.
 3. Tap Arm.
 4. When a stranger arrives, pick Visitor, Temp Visitor, or Restricted.
-5. Use Lockdown only while griefing is happening, then turn it off.
-6. Wear the Owner HUD when you are on the region but not next to the panel.
-7. Tap Update if hover turns red.
+5. Open Visits when you want to see who came by.
+6. Use Lockdown only while griefing is happening, then turn it off.
+7. Wear the Owner HUD when you are on the region but not next to the panel.
+8. Tap Update if hover turns red.
