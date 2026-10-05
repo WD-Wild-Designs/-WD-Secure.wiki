@@ -10,38 +10,32 @@ A fresh approach to security in Second Life. Security Panels by Wild Designs.
 
 Panels are made to look like decor, so they can sit in a home or yard and still watch the land.
 
-It comes ready to rez. It only watches **zones you add**. Until you add a zone, it does not watch anyone.
+## Start Here
 
-## Start here
-
-1. [Quick Start](Quick-Start) — Rez it, add one zone, Arm it.
+1. [Quick Start](Quick-Start) — Rez it, add at least one zone, Arm it.
 2. [Owner Guide](Owner-Guide) — Every menu, list, and rule.
 3. [Updater](Updater) — How to load new scripts onto a unit you already own.
 4. [Changelog](Changelog) — What changed in this release.
 
-## Sold permissions
+## Permissions
 
 | Piece | Perms |
 | --- | --- |
-| Panel / linkset | Modify / Copy / No Transfer |
+| Panel | Copy / Modify / No Transfer |
 | Scripts | Copy / No Modify / No Transfer |
 | Owner HUD | Copy / No Modify / No Transfer |
 
-**Do not deed the unit to a group.** Set it to the parcel group only.
 
 ## Object / chat label
 
 `[WD] Secure` or `[WD] Secure: Feature`
 
-Enter and leave notes do not repeat the product name. Names look like Display Name (username).
 
 ## What this version does not do
 
-* The visit log keeps 40 lines. It does not export a file
-* Adding by key or username works, but Add Near and the arrival box are the sure ways
 * It does not scan the whole region. Parcel only
-* Transfer stays in this region
+* Transfer stays in the same region
 * It does not return objects
-* Lockdown is not on Linden Home
-* The parcel ban list is never used on Linden Home
-* New zones cannot be made between 400 m and 2000 m on Linden Home
+* Lockdown is not on Linden Homes
+* The parcel ban list is never used on Linden Homes
+* New zones cannot be made between 400 m and 2000 m on Linden Homes
