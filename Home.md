@@ -10,12 +10,12 @@ A fresh approach to security in Second Life. Security Panels by Wild Designs.
 
 Panels are made to look like decor, so they can sit in a home or yard and still watch the land.
 
-## Start Here
+## Documentatation
 
-1. [Quick Start](Quick-Start) — Rez it, add at least one zone, Arm it.
-2. [Owner Guide](Owner-Guide) — Every menu, list, and rule.
-3. [Updater](Updater) — How to load new scripts onto a unit you already own.
-4. [Changelog](Changelog) — What changed in this release.
+1. [Quick Start Guide](Quick-Start)
+2. [Owner Guide](Owner-Guide)
+3. [Updater](Updater)
+4. [Changelog](Changelog)
 
 ## Permissions
 
