@@ -4,9 +4,11 @@ The system can tell if you are on Linden Home, mainland, or a private estate. It
 
 ## 1. Rez it
 
-Rez **[WD] Secure** on land you own.
+Rez a **[WD] Secure** Panel on land you own.
 
-If the parcel is group owned, set the object to that group. **Do not deed it to the group.**
+If the parcel is group owned, set the object to that group.
+
+:red_circle: **Do not deed it to the group.** :red_circle:
 
 Touch the unit. The main menu opens.
 
@@ -18,7 +20,7 @@ Tap **Zones**, then **Add**.
 
 **Range**
 
-A ball of space around the panel. It still stays on this parcel.
+A sphere of space around the panel. It still stays on this parcel.
 
 * Linden Home: 20 m to 200 m
 * Mainland and private estate: Full Parcel, Custom Size up to 4096 m, or 20 m to 100 m buttons
@@ -31,7 +33,7 @@ Until you have one zone, the system does not watch anyone.
 
 **Linden Home height rule**
 
-Do not make a new zone while the panel sits between 400 m and 2000 m. Use the ground, or 2000 m and above.
+Do not make a new zone while the panel is between 400 m and 2000 m. Use the ground, or 2000 m and above. Markers will not work if you make a custom zone in that range.
 
 ## 3. Arm it
 
@@ -44,10 +46,10 @@ Go back to the main menu. Tap **Arm**.
 * Orange = Armed, but this object cannot eject. Fix parcel or group rights
 * Yellow = Lockdown. Mainland and private estate only. Emergency use only
 
-**Hover color**
+**Hovertext Color**
 
-* Green = this unit is current
-* Red = an update is ready
+* Green = update is not needed
+* Red = update is needed
 * White = it has not checked yet
 
 ## 4. Strangers
