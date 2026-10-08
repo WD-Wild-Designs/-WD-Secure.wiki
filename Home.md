@@ -21,7 +21,7 @@ Panels are made to look like decor, so they can sit in a home or yard and still 
 
 | Piece | Perms |
 | --- | --- |
-| Panel | :heavy_check_mark: Copy / Modify / No Transfer |
+| Panel | Copy / Modify / No Transfer |
 | Scripts | Copy / No Modify / No Transfer |
 | Owner HUD | Copy / No Modify / No Transfer |
 
