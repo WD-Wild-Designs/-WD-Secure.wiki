@@ -48,9 +48,9 @@ No. The owner is always in charge.
 
 Hover shows this next to the Armed / Disarmed line.
 
-:green_circle: Armed with zones: [Protected]
-:red_circle: Disarmed: [Not Protected, System Not Armed!] - Tap Arm.
-:red_circle: [Not Protected, No Zones Exist!] - Add a zone, then tap Arm.
+:green_circle: Armed with zones: [Protected] - All is good. :green_circle: 
+<br>:red_circle: Disarmed: [Not Protected, System Not Armed!] - Tap Arm. :red_circle: 
+<br>:red_circle: [Not Protected, No Zones Exist!] - Add a zone, then tap Arm. :red_circle: 
 
 ## Can Directors get a HUD?
 
