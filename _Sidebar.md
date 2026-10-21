@@ -5,5 +5,6 @@
 * [Owner Guide](Owner-Guide)
 * [Updater](Updater)
 * [Changelog](Changelog)
+* [FAQ](FAQ)
 
 Wild Designs
