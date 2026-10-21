@@ -1,5 +1,3 @@
-# Quick Start
-
 Rez the panel. Add one zone. Tap Arm. That is enough to protect the land.
 
 The system can tell if you are on Linden Home. On Linden Home it locks tools that would break Linden Home rules. On mainland and private estate, every tool is available. It does not read private estate rules. The scan never leaves your parcel.
