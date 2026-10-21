@@ -1,4 +1,4 @@
-[WD] Secure watches land you own. It can tell if you are on mainland, a private estate, or Linden Home. It turns off tools that would break that land's rules.
+[WD] Secure watches land you own. It can tell if you are on Linden Home. On Linden Home it turns off tools that would break Linden Home rules. On mainland and private estate, every tool is available. It does not read private estate rules.
 
 The scan stays on your parcel. You can take ban lines down. Flyers can pass over. People who do not belong still get a warning, then they are sent away.
 
@@ -12,7 +12,7 @@ It comes ready to rez.
 
 ## 1. What this product is
 
-On mainland and private estate, every tool is available.
+On mainland and private estate, every tool is available. It does not read private estate covenants. Check those rules yourself.
 
 On Linden Home it locks:
 
