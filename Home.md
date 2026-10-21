@@ -2,7 +2,7 @@
 
 Current release:<br> :green_circle: **v1.5.3** :green_circle:
 
-[WD] Secure watches your land. It can tell what kind of parcel you are on. It turns off tools that would break that land's rules.
+[WD] Secure watches your land. It can tell if you are on Linden Home. On Linden Home it turns off tools that would break Linden Home rules. On mainland and private estate, every tool is available. It does not read private estate rules.
 
 The scan stays on your parcel. You can take ban lines down. Flyers can pass over. People who do not belong still get asked to leave, then they are sent away.
 
@@ -42,7 +42,7 @@ Do not deed the panel to a group. Set it to the parcel group only.
 * The parcel ban list is never used on Linden Homes.
 * New zones cannot be made between 400 m and 2000 m on Linden Homes.
 
-Shop: Coming Soon
+Shop: Mordreds Crossing 195/112/2051
 
 **[WD] Secure**
 
