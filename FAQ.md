@@ -2,7 +2,7 @@ Short answers. Tap the matching page if you need more.
 
 ## Does it read private estate rules?
 
-No. It only finds Linden Home on its own. On Linden Home it turns off tools that would break Linden Home rules. On mainland and private estate, every tool is available.
+No. It only finds Linden Home on its own. On Linden Home it turns off tools that would break Linden Home rules. On mainland and private estate, every tool is available. Check your estate rules yourself.
 
 ## Why is the indicator orange?
 
@@ -26,7 +26,7 @@ On Linden Home, hover shows for about 20 seconds after you click the panel, then
 
 ## Can I transfer lists to another region?
 
-No. Transfer stays in the region. Same owner. The other panel must already be a [WD] Secure panel. Lists, zones, options, and the visitor log copy. Scripts stay on each panel.
+No. Transfer stays in this region. Same owner. The other panel must already be a [WD] Secure panel. Lists, zones, options, and the visitor log copy. Scripts stay on each panel.
 
 ## Can I pair this with a rental unit?
 
@@ -38,7 +38,7 @@ Only if the region is one large parcel. A true full-region scan is coming in a l
 
 ## How do I update the panel?
 
-The panel checks for updates on its own. If the hover text turns red, an update is ready. Tap Update on the main menu. The owner gets a shop link and a teleport. Get the current Updater there. Rez it on the ground next to your panel. Do not wear it. Touch it and follow the menu.
+The panel checks for updates on its own. If the hover text turns red, an update is ready. Tap Update on the main menu. The owner gets a shop link and a teleport to Mordreds Crossing 195/112/2051. Get the current Updater there. Rez it on the ground next to your panel. Do not wear it. Touch it and follow the menu.
 
 ## Do I need to add myself?
 
@@ -48,9 +48,11 @@ No. The owner is always in charge.
 
 Hover shows this next to the Armed / Disarmed line.
 
-:green_circle: Armed with zones: [Protected] - All is good. :green_circle: 
-<br>:red_circle: Disarmed: [Not Protected, System Not Armed!] - Tap Arm. :red_circle: 
-<br>:red_circle: [Not Protected, No Zones Exist!] - Add a zone, then tap Arm. :red_circle: 
+| Hover Text | Status | How to Fix |
+| --- | --- | --- |
+| [Protected] | Armed with zones | All is good. |
+| [Not Protected, System Not Armed!] | Disarmed | Tap Arm. |
+| [Not Protected, No Zones Exist!] | No zones | Add a zone, then tap Arm. |
 
 ## Can Directors get a HUD?
 
