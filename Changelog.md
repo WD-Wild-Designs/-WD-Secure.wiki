@@ -1,6 +1,6 @@
-## This Version **1.5.3**
+## This release
 
-Parcel zones can be renamed. The kind stays the same.
+Parcel zones can be renamed.
 
 Hover text shows protection status next to the Armed / Disarmed line:
 
@@ -48,5 +48,6 @@ The Update shop teleport is Mordreds Crossing 195/112/2051.
 * [Owner Guide](Owner-Guide)
 * [Updater](Updater)
 * [Changelog](Changelog)
+* [FAQ](FAQ)
 
 Wild Designs
