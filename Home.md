@@ -18,6 +18,7 @@ Affordable Quality Furniture, Decor and Gadgets.
 2) [Owner Guide](Owner-Guide)
 3) [Updater](Updater)
 4) [Changelog](Changelog)
+5) [FAQ](FAQ)
 
 ## Permissions
 
@@ -51,5 +52,6 @@ Shop: Mordreds Crossing 195/112/2051
 * [Owner Guide](Owner-Guide)
 * [Updater](Updater)
 * [Changelog](Changelog)
+* [FAQ](FAQ)
 
 Wild Designs
