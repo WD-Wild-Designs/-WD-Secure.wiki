@@ -1,3 +1,5 @@
+# Quick Start
+
 Rez the panel. Add one zone. Tap Arm. That is enough to protect the land.
 
 The system can tell if you are on Linden Home. On Linden Home it locks tools that would break Linden Home rules. On mainland and private estate, every tool is available. It does not read private estate rules. The scan never leaves your parcel.
@@ -8,7 +10,7 @@ Rez a **[WD] Secure** Panel on land you own.
 
 If the parcel is group owned, set the object to that group.
 
-:red_circle: **Do not deed it to the group.** :red_circle:
+🔴 **Do not deed it to the group.** 🔴
 
 Touch the unit. The main menu opens.
 
@@ -39,7 +41,9 @@ Do not make a new zone while the panel is between 400 m and 2000 m. Use the grou
 
 Go back to the main menu. Tap **Arm**.
 
-**Panel color**
+**Indicator color**
+
+A small light on the panel is the only part that changes color.
 
 * Red = Off (Disarmed)
 * Green = On (Armed)
@@ -115,5 +119,6 @@ What changed in this release is on the [Changelog](Changelog).
 * [Owner Guide](Owner-Guide)
 * [Updater](Updater)
 * [Changelog](Changelog)
+* [FAQ](FAQ)
 
 Wild Designs
