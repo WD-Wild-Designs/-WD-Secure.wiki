@@ -1,6 +1,6 @@
 Rez the panel. Add one zone. Tap Arm. That is enough to protect the land.
 
-The system can tell if you are on Linden Home, mainland, or a private estate. It locks tools that would break Linden Home rules. The scan never leaves your parcel.
+The system can tell if you are on Linden Home. On Linden Home it locks tools that would break Linden Home rules. On mainland and private estate, every tool is available. It does not read private estate rules. The scan never leaves your parcel.
 
 ## 1. Rez it
 
@@ -20,20 +20,20 @@ Tap **Zones**, then **Add**.
 
 **Range**
 
-A sphere of space around the panel. It still stays on this parcel.
+A circle of space around the panel. It still stays on this parcel.
 
 * Linden Home: 20 m to 200 m
 * Mainland and private estate: Full Parcel, Custom Size up to 4096 m, or 20 m to 100 m buttons
 
 **Custom Zone**
 
-Two boxes rez. Move **Lo** to the lowest left. Move **Hi** to the highest right. Touch either box. Tap **Save**. Type a name. The boxes delete themselves.
+Markers and a purple frame rez in front of the panel. Move **Lo** to the lowest side. Move **Hi** to the highest opposite side. The purple frame shows the box. Touch either marker. Tap **Save**. Type a name. The markers and frame delete themselves.
 
 Until you have one zone, the system does not watch anyone.
 
 **Linden Home height rule**
 
-Do not make a new zone while the panel is between 400 m and 2000 m. Use the ground, or 2000 m and above. Markers will not work if you make a custom zone in that range.
+Do not make a new zone while the panel is between 400 m and 2000 m. Use the ground, or 2000 m and above.
 
 ## 3. Arm it
 
@@ -43,14 +43,20 @@ Go back to the main menu. Tap **Arm**.
 
 * Red = Off (Disarmed)
 * Green = On (Armed)
-* Orange = Armed, but this object cannot eject. Fix parcel or group rights
-* Yellow = Lockdown. Mainland and private estate only. Emergency use only
+* Orange = Armed, but this object cannot eject. Fix parcel or group rights.
+* Yellow = Lockdown. Mainland and private estate only.
 
-**Hovertext Color**
+**Hover text color**
 
 * Green = update is not needed
 * Red = update is needed
 * White = it has not checked yet
+
+Hover also shows if the land is protected:
+
+* Armed with zones: [Protected]
+* Disarmed: [Not Protected, System Not Armed!]
+* No zones: [Not Protected, No Zones Exist!]
 
 ## 4. Strangers
 
@@ -92,7 +98,7 @@ Last button on each menu. Opens this wiki. It does not print a guide in local ch
 
 **Lockdown**
 
-Mainland and private estate only. Use it while you are being griefed. Do not leave it on. Use Arm for daily protection.
+Mainland and private estate only. It locks the parcel to people already on your lists. Everyone else is sent away and added to Restricted. Use Arm for daily protection.
 
 **Linden Home**
 
@@ -101,3 +107,13 @@ No Lockdown. No parcel ban list. No Full Parcel zone. Eject only. Range cap 200 
 Need more detail? Open the [Owner Guide](Owner-Guide).
 
 What changed in this release is on the [Changelog](Changelog).
+
+**[WD] Secure**
+
+* [Home](Home)
+* [Quick Start](Quick-Start)
+* [Owner Guide](Owner-Guide)
+* [Updater](Updater)
+* [Changelog](Changelog)
+
+Wild Designs
