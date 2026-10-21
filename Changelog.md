@@ -1,4 +1,4 @@
-## This Release
+## This Release :green_circle: **v1.5.3** :green_circle:
 
 Parcel zones can be renamed. The kind stays the same.
 
