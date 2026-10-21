@@ -39,7 +39,7 @@ Do not deed the unit to a group. Set it to the parcel group only.
 **Already inside the panel**
 
 * Engine, Text, Console, Access, Check, Visits, and Options
-* WD Zone Lo and WD Zone Hi
+* WD Zone Lo, WD Zone Hi, and WD Zone Frame
 * [WD] Secure: Owner HUD
 
 Text draws hover text and panel color. Engine watches the land.
@@ -52,16 +52,16 @@ Text draws hover text and panel color. Engine watches the land.
 
 Chat label: `[WD] Secure` or `[WD] Secure: Feature`
 
-There is no Staff HUD. Owner HUD only.
+Owner HUD only.
 
 ## 3. First setup
 
-1. Rez [WD] Secure on land you own, or land your group can eject from.
-2. If the parcel is group owned, set the object to that group. Do not deed it.
-3. Touch it. The main menu opens.
-4. Open Zones and add at least one zone.
-5. You do not add yourself. The owner is always in charge.
-6. Tap Arm when you are ready.
+1) Rez [WD] Secure on land you own, or land your group can eject from.
+2) If the parcel is group owned, set the object to that group. Do not deed it.
+3) Touch it. The main menu opens.
+4) Open Zones and add at least one zone.
+5) You do not add yourself. The owner is always in charge.
+6) Tap Arm when you are ready.
 
 **Panel color**
 
@@ -114,7 +114,7 @@ Options can treat people who wear the panel's group as Visitor, Director, or Lea
 
 Touch the panel, or wear the Owner HUD on the same region.
 
-The menu title is `[WD] Secure`. Help lines are on this wiki, not in the box. Tap **Help** to open the matching page.
+Help lines are on this wiki, not in the box. Tap **Help** to open the matching page.
 
 **Buttons you may see**
 
@@ -142,11 +142,11 @@ Enter and leave notes can still print to staff on the parcel. Removal is off. Vi
 
 **Lockdown** (mainland and private estate only)
 
-This is for griefing. Not for daily use. Not on Linden Home.
+This locks the parcel so only people already on your lists may stay. Everyone else is sent away and added to Restricted. Not on Linden Home.
 
-1. Tap Lockdown.
-2. Read the confirm box.
-3. Tap Lockdown again.
+1) Tap Lockdown.
+2) Read the confirm box.
+3) Tap Lockdown again.
 
 What happens:
 
@@ -177,6 +177,7 @@ Owner and Leaders only. The page changes to match the land.
 * Use Eject / Use TP Home (not on Linden Home)
 * Land Ban On / Land Ban Off (not on Linden Home)
 * Hover On / Hover Off
+* Invisible / Visible
 * Group Tag (owner only). Cycles Visitor, Director, Leader, Off
 * Get HUD (owner only)
 * Transfer
@@ -187,6 +188,8 @@ Visits and Update are on the main menu, not here.
 
 Warn time is how long a stranger has after the warning IM. Lockdown ignores warn time.
 
+Hover Off shows the text while the menu is open, then hides. Hover On stays on. On Linden Home the hover always hides after a short time.
+
 ## 8. Zones
 
 Owner and Leaders only.
@@ -195,20 +198,22 @@ The menu shows how many zones are saved. Buttons: Back, Add, List, Rename, Delet
 
 Until you add a zone, the system does not watch anyone.
 
+You can rename any zone, including a parcel zone. The kind stays the same.
+
 **Add**
 
 Buttons: Back, Range, Custom Zone, Help.
 
 Range: pick a size in meters. It stays on this parcel. Name it, then submit.
 
-Custom Zone: two boxes rez. Move Lo to the lowest left. Move Hi to the highest right. Touch either box, tap Save, type a name.
+Custom Zone: markers and a purple frame rez in front of the panel. Move Lo to the lowest side. Move Hi to the highest opposite side. The purple frame shows the box. Touch either marker, tap Save, type a name. The frame dies when you Save or Delete.
 
 **Range sizes**
 
 * Linden Home: 20, 40, 60, 80, 100, 120, 140, 160, 180, 200 meters
 * Mainland / private: Full Parcel, Custom Size up to 4096 m, then 20, 30, 40, 50, 60, 80, 100
 
-Full Parcel is not on Linden Home. Parcel zones keep the live parcel name. You cannot rename those.
+Full Parcel is not on Linden Home.
 
 The zone list in chat starts with Zone List:.
 
@@ -252,9 +257,11 @@ If you remove a Leader or Director, that person also gets an IM.
 
 Picks someone within 20 m.
 
-**Add Key**
+**Add Name**
 
-Paste a UUID or a username. This path is weaker. Use Add Near or the arrival box when you can.
+Type a username or paste a key. Username is not the display name. Resident names use Firstname Lastname.
+
+Use Add Near or the arrival box when the person is nearby.
 
 ## 10. Visits
 
@@ -278,7 +285,7 @@ The panel keeps a short log of who entered a zone. It is for your parcel. It is 
 * Help: opens this guide
 * Back
 
-Each name is one profile link: Display Name (username).
+Each name is one profile link: Display Name (username). Never square brackets around the username.
 
 Stats shows the Visitor Log count.
 
@@ -306,7 +313,7 @@ Display Name (username) has entered [zone].
 
 Display Name (username) has left [zone].
 
-The whole name is one profile link.
+The whole name is one profile link. Never square brackets around the username.
 
 **Region restart**
 
@@ -324,7 +331,13 @@ Owner box, grid-wide.
 
 ## 13. Hover text
 
-When Hover is ON you see version, armed state, parcel, zones, region, last restart, FPS, dilation, and avatar count.
+When Hover is ON you see version, armed state, protection status, parcel, zones, region, last restart, FPS, dilation, and avatar count.
+
+Protection status next to the Armed / Disarmed line:
+
+* Armed with zones: [Protected]
+* Disarmed: [Not Protected, System Not Armed!]
+* No zones: [Not Protected, No Zones Exist!]
 
 Color:
 
@@ -334,7 +347,7 @@ Color:
 
 If an update is ready the hover line also says [Update Required!].
 
-Hover Off clears the text. Invisible makes the panel body see-through. Hover can still show.
+Hover Off clears the text after the menu closes. Invisible makes the panel body see-through. Hover can still show.
 
 On Linden Home, hover shows for about 20 seconds after you click the panel.
 
@@ -369,7 +382,7 @@ Wear it on the same region as the panel. Touch it. Buttons: Menu, Stats, Close.
 
 Update is not on the HUD. Visits is not on the HUD. Use the panel main menu.
 
-The HUD does not hold the security scripts. There is no Staff HUD.
+The HUD does not hold the security scripts. Owner HUD only.
 
 ## 17. Update check
 
@@ -401,8 +414,6 @@ Rules:
 * Scripts are not copied
 * Each panel keeps its own version
 
-Housing is retired. The button name is Transfer.
-
 ## 19. Updater
 
 See the [Updater](Updater) page.
@@ -422,8 +433,7 @@ Eject works when you own the parcel, or the object is set to the parcel group an
 
 ## 21. What this version does not do
 
-* The visit log is 40 lines. It does not export a file
-* Add by key or username is the weaker add path
+* The visit log is 40 lines
 * No region-wide scan
 * Transfer stays in this region
 * No object return
@@ -431,11 +441,21 @@ Eject works when you own the parcel, or the object is set to the parcel group an
 
 ## 22. Daily use
 
-1. Add your zones.
-2. Add household people as Visitors, or set Group Tag if your group should be allowed.
-3. Tap Arm.
-4. When a stranger arrives, pick Visitor, Temp Visitor, or Restricted.
-5. Open Visits when you want to see who came by.
-6. Use Lockdown only while griefing is happening, then turn it off.
-7. Wear the Owner HUD when you are on the region but not next to the panel.
-8. Tap Update if hover turns red.
+1) Add your zones.
+2) Add household people as Visitors, or set Group Tag if your group should be allowed.
+3) Tap Arm.
+4) When a stranger arrives, pick Visitor, Temp Visitor, or Restricted.
+5) Open Visits when you want to see who came by.
+6) Use Lockdown only while you need the parcel locked to people already on your lists, then turn it off.
+7) Wear the Owner HUD when you are on the region but not next to the panel.
+8) Tap Update if hover turns red.
+
+**[WD] Secure**
+
+* [Home](Home)
+* [Quick Start](Quick-Start)
+* [Owner Guide](Owner-Guide)
+* [Updater](Updater)
+* [Changelog](Changelog)
+
+Wild Designs
