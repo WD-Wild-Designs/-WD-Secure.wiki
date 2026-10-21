@@ -42,7 +42,7 @@ Do not deed the unit to a group. Set it to the parcel group only.
 * WD Zone Lo, WD Zone Hi, and WD Zone Frame
 * [WD] Secure: Owner HUD
 
-Text draws hover text and panel color. Engine watches the land.
+Text draws hover text and indicator color. Engine watches the land.
 
 **Also in the product folder**
 
@@ -63,7 +63,9 @@ Owner HUD only.
 5) You do not add yourself. The owner is always in charge.
 6) Tap Arm when you are ready.
 
-**Panel color**
+**Indicator color**
+
+A small light on the panel is the only part that changes color.
 
 * Red = Disarmed
 * Green = Armed
@@ -150,7 +152,7 @@ This locks the parcel so only people already on your lists may stay. Everyone el
 
 What happens:
 
-* The panel turns yellow.
+* The indicator turns yellow.
 * There is no wait.
 * Anyone not on your list is sent away and added to Restricted.
 * If Land Ban is On, they also go on the parcel ban list.
@@ -424,6 +426,8 @@ Same owner. Do not deed the panel. The panel must be Modify.
 
 ## 20. Colors and rights
 
+The indicator is a small light on the panel. It is the only part that changes color.
+
 * Red = Disarmed
 * Green = Armed
 * Yellow = Lockdown
@@ -457,5 +461,6 @@ Eject works when you own the parcel, or the object is set to the parcel group an
 * [Owner Guide](Owner-Guide)
 * [Updater](Updater)
 * [Changelog](Changelog)
+* [FAQ](FAQ)
 
 Wild Designs
