@@ -1,16 +1,22 @@
-# Changelog
-
 ## This release
 
-Visits and Update are on the main menu for Owner and Leader. Options no longer has those two buttons.
+Parcel zones can be renamed. The kind stays the same.
 
-Help opens this wiki. Menus stay quiet.
+Hover text shows protection status next to the Armed / Disarmed line:
 
-Hover text and panel color are drawn by the Text script.
+* Armed with zones: [Protected]
+* Disarmed: [Not Protected, System Not Armed!]
+* No zones: [Not Protected, No Zones Exist!]
 
-Visitor log times are SLT. The log keeps the last 40 enters. Staff are not logged.
+Lockdown wording updated. It locks the parcel to people already on the lists. Everyone else is booted and banned.
 
-Names use Display Name (username). The username is not in square brackets.
+Custom Zone markers rez in front of the panel.
+
+Temporary WD Zone Frame draws a purple box outline while the markers are out. It dies on Save or Delete.
+
+Hover Off now shows while the menu is open, then hides. Hover On stays on.
+
+All dialog titles use [Main], [Zones], [Options], [Access], and so on. Buttons are unchanged.
 
 The Update shop teleport is Mordreds Crossing 195/112/2051.
 
@@ -30,8 +36,17 @@ The Update shop teleport is Mordreds Crossing 195/112/2051.
 ### Known limits
 
 * The visit log keeps 40 lines. Older lines drop off.
-* Add by key or username is the weaker add path
 * Transfer cannot leave the region
 * No region-wide scan
 * No object return
 * Lockdown is not on Linden Home
+
+**[WD] Secure**
+
+* [Home](Home)
+* [Quick Start](Quick-Start)
+* [Owner Guide](Owner-Guide)
+* [Updater](Updater)
+* [Changelog](Changelog)
+
+Wild Designs
