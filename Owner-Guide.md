@@ -200,7 +200,7 @@ The menu shows how many zones are saved. Buttons: Back, Add, List, Rename, Delet
 
 Until you add a zone, the system does not watch anyone.
 
-You can rename any zone, including a parcel zone. The kind stays the same.
+You can rename any zone, including a parcel zone.
 
 **Add**
 
@@ -208,7 +208,7 @@ Buttons: Back, Range, Custom Zone, Help.
 
 Range: pick a size in meters. It stays on this parcel. Name it, then submit.
 
-Custom Zone: markers and a purple frame rez in front of the panel. Move Lo to the lowest side. Move Hi to the highest opposite side. The purple frame shows the box. Touch either marker, tap Save, type a name. The frame dies when you Save or Delete.
+Custom Zone: markers and a purple frame rez in front of the panel. Move Lo to the lowest side. Move Hi to the highest opposite side. The purple frame shows the box. It stays locked to the markers on Linden Home the same way it does on mainland. Touch either marker, tap Save, type a name. The frame dies when you Save or Delete.
 
 **Range sizes**
 
@@ -462,5 +462,3 @@ Eject works when you own the parcel, or the object is set to the parcel group an
 * [Updater](Updater)
 * [Changelog](Changelog)
 * [FAQ](FAQ)
-
-Wild Designs
