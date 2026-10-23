@@ -27,7 +27,7 @@ A circle of space around the panel. It still stays on this parcel.
 
 **Custom Zone**
 
-Markers and a purple frame rez in front of the panel. Move **Lo** to the lowest side. Move **Hi** to the highest opposite side. The purple frame shows the box. Touch either marker. Tap **Save**. Type a name. The markers and frame delete themselves.
+Markers and a purple frame rez in front of the panel. Move **Lo** to the lowest side. Move **Hi** to the highest opposite side. The purple frame shows the box. It stays locked to the markers on Linden Home the same way it does on mainland. Touch either marker. Tap **Save**. Type a name. The markers and frame delete themselves.
 
 Until you have one zone, the system does not watch anyone.
 
@@ -118,5 +118,3 @@ What changed in this release is on the [Changelog](Changelog).
 * [Updater](Updater)
 * [Changelog](Changelog)
 * [FAQ](FAQ)
-
-Wild Designs
