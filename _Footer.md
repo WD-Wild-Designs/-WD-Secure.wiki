@@ -1,1 +1,1 @@
-Wild Designs · [WD] Secure v1.5.3 · Release Date: [Oct-21-2026]
+Wild Designs · [WD] Secure v1.5.4 · Release Date: [Oct-23-2026]
