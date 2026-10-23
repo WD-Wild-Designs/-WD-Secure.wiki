@@ -22,11 +22,11 @@ Affordable Quality Furniture, Decor and Gadgets.
 
 ## Permissions
 
-| Piece | Perms |
+| Piece | Copy | Modify | Transfer |
 | --- | --- |
-| Panel | Copy / Modify / No Transfer |
-| Scripts | Copy / No Modify / No Transfer |
-| Owner HUD | Copy / No Modify / No Transfer |
+| Panel | :heavy_check_mark: | :heavy_check_mark: | :x: |
+| Scripts | :heavy_check_mark: | :x: | :x: |
+| Owner HUD | heavy_check_mark: | :x: | :x: |
 
 Do not deed the panel to a group. Set it to the parcel group only.
 
