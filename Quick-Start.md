@@ -109,12 +109,3 @@ No Lockdown. No parcel ban list. No Full Parcel zone. Eject only. Range cap 200 
 Need more detail? Open the [Owner Guide](Owner-Guide).
 
 What changed in this release is on the [Changelog](Changelog).
-
-**[WD] Secure**
-
-* [Home](Home)
-* [Quick Start](Quick-Start)
-* [Owner Guide](Owner-Guide)
-* [Updater](Updater)
-* [Changelog](Changelog)
-* [FAQ](FAQ)
