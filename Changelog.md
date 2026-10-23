@@ -1,27 +1,17 @@
 ## This release
 
-Parcel zones can be renamed.
-
-Hover text shows protection status next to the Armed / Disarmed line:
-
-* Armed with zones: [Protected]
-* Disarmed: [Not Protected, System Not Armed!]
-* No zones: [Not Protected, No Zones Exist!]
-
-Lockdown wording updated. It locks the parcel to people already on the lists. Everyone else is booted and banned.
-
-Custom Zone markers rez in front of the panel.
-
-Temporary WD Zone Frame draws a purple box outline while the markers are out. It dies on Save or Delete.
-
-Hover Off now shows while the menu is open, then hides. Hover On stays on.
-
-All dialog titles use [Main], [Zones], [Options], [Access], and so on. Buttons are unchanged.
+Custom Zone Frame now works on Linden Home the same way it does on mainland. The purple box stays locked to the markers.
 
 The Update shop teleport is Mordreds Crossing 195/112/2051.
 
 ### Also in this product
 
+* Parcel zones can be renamed
+* Hover text shows protection status next to the Armed / Disarmed line
+* Lockdown locks the parcel to people already on the lists. Everyone else is booted and banned
+* Custom Zone markers rez in front of the panel
+* Temporary WD Zone Frame draws a purple box outline while the markers are out. It dies on Save or Delete
+* Hover Off shows while the menu is open, then hides. Hover On stays on
 * Visitor log. List, Clear, and a count on Stats. Transfer copies the log
 * Group tag on Options. Cycles Visitor, Director, Leader, Off. Default is Visitor
 * Temp Visitor lasts until midnight SLT
@@ -35,9 +25,9 @@ The Update shop teleport is Mordreds Crossing 195/112/2051.
 
 ### Known limits
 
-* The visit log keeps 40 lines. Older lines drop off.
+* The visit log keeps 40 lines. Oldist lines drop off first.
 * Transfer cannot leave the region
-* No region-wide scan
+* No region-wide scan, only scans parcels
 * No object return
 * Lockdown is not on Linden Home
 
@@ -49,5 +39,3 @@ The Update shop teleport is Mordreds Crossing 195/112/2051.
 * [Updater](Updater)
 * [Changelog](Changelog)
 * [FAQ](FAQ)
-
-Wild Designs
