@@ -26,7 +26,7 @@ Watch also ignores that height band on Linden Home.
 
 ## 2. What is in the box
 
-The panel is ready to rez. You do not put scripts together.
+The panel is ready to rez.
 
 **Permissions**
 
