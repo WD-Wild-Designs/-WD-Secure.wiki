@@ -1,5 +1,4 @@
-**[WD] Secure**
-By Wild Designs
+**[WD] Secure**<br>by Wild Designs
 
 * [Home](Home)
 * [Quick Start](Quick-Start)
