@@ -22,11 +22,11 @@ Affordable Quality Furniture, Decor and Gadgets.
 
 ## Permissions
 
-| Piece | Copy | Modify | Transfer |
-| --- | --- | --- | --- |
-| Panel | :heavy_check_mark: | :heavy_check_mark: | :x: |
-| Scripts | :heavy_check_mark: | :x: | :x: |
-| Owner HUD | heavy_check_mark: | :x: | :x: |
+|  | Copy | Modify | Transfer |
+| :---: | :---: | :---: | :---: |
+| Panel | :green_circle: | :green_circle: | :x: |
+| Scripts | :green_circle: | :x: | :x: |
+| Owner HUD | :green_circle: | :x: | :x: |
 
 Do not deed the panel to a group. Set it to the parcel group only.
 
@@ -42,14 +42,3 @@ Do not deed the panel to a group. Set it to the parcel group only.
 * Lockdown is not on Linden Homes.
 * The parcel ban list is never used on Linden Homes.
 * New zones cannot be made between 400 m and 2000 m on Linden Homes.
-
-Shop: Mordreds Crossing 195/112/2051
-
-**[WD] Secure**
-
-* [Home](Home)
-* [Quick Start](Quick-Start)
-* [Owner Guide](Owner-Guide)
-* [Updater](Updater)
-* [Changelog](Changelog)
-* [FAQ](FAQ)
