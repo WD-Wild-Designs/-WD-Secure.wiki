@@ -27,7 +27,7 @@ The Update shop teleport is <a href="https://maps.secondlife.com/secondlife/Mord
 
 * The visit log keeps 40 lines. Oldist lines drop off first.
 * Transfer cannot leave the region
-* No region-wide scan, only scans parcels
+* Scan stays on the parcel the Panel is rezzed on. A one-parcel region is covered. It does not cross parcel lines.
 * No object return
 * Lockdown is not on Linden Home
 
