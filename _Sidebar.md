@@ -1,4 +1,5 @@
 **[WD] Secure**
+By Wild Designs
 
 * [Home](Home)
 * [Quick Start](Quick-Start)
@@ -6,5 +7,3 @@
 * [Updater](Updater)
 * [Changelog](Changelog)
 * [FAQ](FAQ)
-
-Wild Designs
