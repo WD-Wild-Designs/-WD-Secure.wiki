@@ -1,6 +1,6 @@
 This object updates an existing [WD] Secure panel. It is not the panel.
 
-Object name: **[WD] Secure - Updater 1.5.3**
+Object name: **[WD] Secure - Updater 1.5.4**
 
 ## How to use it
 
@@ -62,5 +62,3 @@ A short particle stream toward the panel, then Loading lines, then sent Lo / Hi 
 * [Updater](Updater)
 * [Changelog](Changelog)
 * [FAQ](FAQ)
-
-Wild Designs
