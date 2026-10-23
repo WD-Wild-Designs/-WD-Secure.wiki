@@ -422,11 +422,11 @@ See the [Updater](Updater) page.
 
 Rez it on the ground next to your panel. Do not wear it to update. Lists, zones, and the visitor log stay. The Updater deletes itself when it is done.
 
-Same owner. Do not deed the panel. The panel must be Modify.
+Must be the same owner as the [WD] Secure Panel. Do not deed the Updater.
 
 ## 20. Colors and rights
 
-The indicator is a small light on the panel. It is the only part that changes color.
+The indicator is a small light on the panel. It is the only part that changes color. Please Note: If you have made the indicator invisible, you won't see the color.
 
 * Red = Disarmed
 * Green = Armed
@@ -453,12 +453,3 @@ Eject works when you own the parcel, or the object is set to the parcel group an
 6) Use Lockdown only while you need the parcel locked to people already on your lists, then turn it off.
 7) Wear the Owner HUD when you are on the region but not next to the panel.
 8) Tap Update if hover turns red.
-
-**[WD] Secure**
-
-* [Home](Home)
-* [Quick Start](Quick-Start)
-* [Owner Guide](Owner-Guide)
-* [Updater](Updater)
-* [Changelog](Changelog)
-* [FAQ](FAQ)
