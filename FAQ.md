@@ -50,9 +50,9 @@ Hover shows this next to the Armed / Disarmed line.
 
 | Hover Text | Status | How to Fix |
 | --- | --- | --- |
-| [Protected] | Armed with zones | All is good. |
-| [Not Protected, System Not Armed!] | Disarmed | Tap Arm. |
-| [Not Protected, No Zones Exist!] | No zones | Add a zone, then tap Arm. |
+| [Protected] | :heavy_check_mark: Armed with zones | All is good. |
+| [Not Protected, System Not Armed!] | :x: Disarmed | Tap Arm. |
+| [Not Protected, No Zones Exist!] | :x: No zones | Add a zone, then tap Arm. |
 
 ## Can Directors get a HUD?
 
@@ -70,5 +70,3 @@ Lockdown is not on Linden Home. On mainland and private estate it locks the parc
 * [Updater](Updater)
 * [Changelog](Changelog)
 * [FAQ](FAQ)
-
-Wild Designs
