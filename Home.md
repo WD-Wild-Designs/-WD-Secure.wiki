@@ -1,6 +1,6 @@
 # [WD] Secure
 
-Current release:<br> :green_circle: **v1.5.3** :green_circle:
+Current release:<br> :green_circle: **v1.5.4** :green_circle:
 
 [WD] Secure watches your land. It can tell if you are on Linden Home. On Linden Home it turns off tools that would break Linden Home rules. On mainland and private estate, every tool is available. It does not read private estate rules.
 
@@ -53,5 +53,3 @@ Shop: Mordreds Crossing 195/112/2051
 * [Updater](Updater)
 * [Changelog](Changelog)
 * [FAQ](FAQ)
-
-Wild Designs
