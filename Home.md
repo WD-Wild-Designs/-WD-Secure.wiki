@@ -23,7 +23,7 @@ Affordable Quality Furniture, Decor and Gadgets.
 ## Permissions
 
 | Piece | Copy | Modify | Transfer |
-| --- | --- |
+| --- | --- | --- | --- |
 | Panel | :heavy_check_mark: | :heavy_check_mark: | :x: |
 | Scripts | :heavy_check_mark: | :x: | :x: |
 | Owner HUD | heavy_check_mark: | :x: | :x: |
