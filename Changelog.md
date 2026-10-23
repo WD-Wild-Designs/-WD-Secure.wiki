@@ -2,7 +2,7 @@
 
 Custom Zone Frame now works on Linden Home the same way it does on mainland. The purple box stays locked to the markers.
 
-The Update shop teleport is <a href="https://maps.secondlife.com/secondlife/Mordreds%20Crossing/195/112/2051">Mordreds Crossing 195/112/2051</a><br>To open the link in a new tab, Ctrl + click the link (Cmd + click on a Mac), or middle-click it.
+The Update shop teleport is <a href="https://maps.secondlife.com/secondlife/Mordreds%20Crossing/195/112/2051">Mordreds Crossing 195/112/2051</a> Note: To open the link in a new tab, Ctrl + click the link (Cmd + click on a Mac), or middle-click it.
 
 ### Also in this product
 
