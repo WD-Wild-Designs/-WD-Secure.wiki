@@ -8,6 +8,10 @@ No. It only finds Linden Home on its own. On Linden Home it turns off tools that
 
 The indicator is a small light on the panel. It is the only part that changes color. Orange means Armed, but this object cannot eject. You own the parcel, or set the panel to the parcel group that can eject. Do not deed it.
 
+## Why can flyers still pass on mainland?
+
+Open Air Space is on by default on mainland. The panel does not scan 400 m to 2000 m. Flyers can pass. This stays on during Lockdown. Turn it off in Options if you want that air scanned. On Linden Home this band is always ignored. It cannot be turned on.
+
 ## Why did my new zone fail on Linden Home?
 
 New zones cannot be made between 400 m and 2000 m on Linden Home. Use the ground, or 2000 m and above. Full Parcel is also locked on Linden Home. Range stops at 200 m.
@@ -49,8 +53,8 @@ No. The owner is always in charge.
 Hover shows this next to the Armed / Disarmed line.
 
 | Hover Text | Status | How to Fix |
-| --- | --- | --- |
-| [Protected] | :heavy_check_mark: Armed with zones | All is good. |
+| :---: | :---: | :---: |
+| [Protected] | :white_check_mark: Armed with zones | All is good. |
 | [Not Protected, System Not Armed!] | :x: Disarmed | Tap Arm. |
 | [Not Protected, No Zones Exist!] | :x: No zones | Add a zone, then tap Arm. |
 
@@ -61,12 +65,3 @@ No. Get HUD is owner only. Leaders and Directors use the panel.
 ## Why is Lockdown missing?
 
 Lockdown is not on Linden Home. On mainland and private estate it locks the parcel to people already on your lists. Everyone else is sent away and added to Restricted.
-
-**[WD] Secure**
-
-* [Home](Home)
-* [Quick Start](Quick-Start)
-* [Owner Guide](Owner-Guide)
-* [Updater](Updater)
-* [Changelog](Changelog)
-* [FAQ](FAQ)
