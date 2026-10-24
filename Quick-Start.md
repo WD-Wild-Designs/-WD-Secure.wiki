@@ -35,6 +35,10 @@ Until you have one zone, the system does not watch anyone.
 
 Do not make a new zone while the panel is between 400 m and 2000 m. Use the ground, or 2000 m and above.
 
+**Mainland Open Air Space**
+
+On by default. The panel does not scan 400 m to 2000 m, so flyers can pass. Turn it off in Options if you want that air scanned.
+
 ## 3. Arm it
 
 Go back to the main menu. Tap **Arm**.
@@ -100,7 +104,7 @@ Last button on each menu. Opens this wiki. It does not print a guide in local ch
 
 **Lockdown**
 
-Mainland and private estate only. It locks the parcel to people already on your lists. Everyone else is sent away and added to Restricted. Use Arm for daily protection.
+Mainland and private estate only. It locks the parcel to people already on your lists. Everyone else is sent away and added to Restricted. On mainland, Open Air Space stays on, so flyers between 400 m and 2000 m can still pass. Use Arm for daily protection.
 
 **Linden Home**
 
