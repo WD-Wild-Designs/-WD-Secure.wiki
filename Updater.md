@@ -21,6 +21,7 @@ Pick only the one you want to update.
 ## Scripts it updates
 
 - WD_Secure_Access.lsl
+- WD_Secure_Airspace.lsl
 - WD_Secure_Check.lsl
 - WD_Secure_Console.lsl
 - WD_Secure_Engine.lsl
