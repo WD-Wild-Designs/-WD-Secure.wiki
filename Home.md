@@ -1,6 +1,6 @@
 # [WD] Secure
 
-Current release:<br> :green_circle: **v1.5.4** :green_circle:
+Current release:<br> :green_circle: **v1.5.5** :green_circle:
 
 [WD] Secure watches your land. It can tell if you are on Linden Home. On Linden Home it turns off tools that would break Linden Home rules. On mainland and private estate, every tool is available. It does not read private estate rules.
 
@@ -23,7 +23,7 @@ Affordable Quality Furniture, Decor and Gadgets.
 ## Permissions
 
 |  | Copy | Modify | Transfer |
-| :---: | :---: | :---: | :---: |
+| --- | --- | --- | --- |
 | Panel | :green_circle: | :green_circle: | :x: |
 | Scripts | :green_circle: | :x: | :x: |
 | Owner HUD | :green_circle: | :x: | :x: |
@@ -42,3 +42,4 @@ Do not deed the panel to a group. Set it to the parcel group only.
 * Lockdown is not on Linden Homes.
 * The parcel ban list is never used on Linden Homes.
 * New zones cannot be made between 400 m and 2000 m on Linden Homes.
+* Mainland Open Air Space is on by default. Flyers between 400 m and 2000 m can pass. Turn it off in Options.
