@@ -26,7 +26,7 @@ Watch also ignores that height band on Linden Home.
 
 ## 2. What is in the box
 
-The panel is ready to rez.
+The panel is ready to rez. You do not put scripts together.
 
 **Permissions**
 
@@ -146,6 +146,8 @@ Enter and leave notes can still print to staff on the parcel. Removal is off. Vi
 
 This locks the parcel so only people already on your lists may stay. Everyone else is sent away and added to Restricted. Not on Linden Home.
 
+On mainland, Open Air Space stays on during Lockdown. Flyers between 400 m and 2000 m can still pass. The parcel below stays locked to people on your lists.
+
 1) Tap Lockdown.
 2) Read the confirm box.
 3) Tap Lockdown again.
@@ -172,6 +174,7 @@ Owner and Leaders only. The page changes to match the land.
 * Hover and Visible: ON or OFF
 * Parcel ban: ON, OFF, or Linden Homes Rule
 * Group tag: Visitor, Director, Leader, or Off
+* Open Air Space: ON by default on mainland. Off means the panel scans 400 m to 2000 m too.
 
 **Buttons**
 
@@ -180,6 +183,7 @@ Owner and Leaders only. The page changes to match the land.
 * Land Ban On / Land Ban Off (not on Linden Home)
 * Hover On / Hover Off
 * Invisible / Visible
+* Open Air Off / Open Air On (mainland only)
 * Group Tag (owner only). Cycles Visitor, Director, Leader, Off
 * Get HUD (owner only)
 * Transfer
@@ -232,6 +236,10 @@ When Save works you get:
 * Save stays blocked until both markers are below 400 m or above 2000 m.
 * Watch already ignores that airspace.
 * Old zones are not deleted.
+
+**Mainland Open Air Space**
+
+On by default. The panel does not scan 400 m to 2000 m. Flyers can pass. Turn it off in Options if you want that air scanned. It stays on during Lockdown.
 
 ## 9. Access
 
@@ -438,7 +446,7 @@ Eject works when you own the parcel, or the object is set to the parcel group an
 ## 21. What this version does not do
 
 * The visit log is 40 lines
-* No region-wide scan
+* Scan stays on the parcel the Panel is rezzed on. A one-parcel region is covered. It does not cross parcel lines.
 * Transfer stays in this region
 * No object return
 * Lockdown is not on Linden Home
