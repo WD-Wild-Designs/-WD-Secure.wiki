@@ -1,8 +1,10 @@
 ## This release
 
-Custom Zone Frame now works on Linden Home the same way it does on mainland. The purple box stays locked to the markers.
+Mainland Open Air Space is on by default. The panel does not scan 400 m to 2000 m, so flyers can pass. Turn it off in Options if you want that air scanned. It stays on during Lockdown, so flyers still pass while the parcel stays locked to people on your lists.
 
-The Update shop teleport is <a href="https://maps.secondlife.com/secondlife/Mordreds%20Crossing/195/112/2051">Mordreds Crossing 195/112/2051</a> Note: To open the link in a new tab, Ctrl + click the link (Cmd + click on a Mac), or middle-click it.
+On Linden Home this band is always off for watch. It cannot be turned on.
+
+The Update shop teleport is <a href="https://maps.secondlife.com/secondlife/Mordreds%20Crossing/195/112/2051">Mordreds Crossing 195/112/2051</a>. Note: To open the link in a new tab, Ctrl + click the link (Cmd + click on a Mac), or middle-click it.
 
 ### Also in this product
 
@@ -21,21 +23,13 @@ The Update shop teleport is <a href="https://maps.secondlife.com/secondlife/Mord
 * Lockdown with confirm on mainland and private estate only
 * Owner HUD. Buttons: Menu, Stats, Close
 * Updater rezzed on the ground
+* Custom Zone Frame works on Linden Home the same way it does on mainland. The purple box stays locked to the markers
 * Linden Home blocks new zones between 400 m and 2000 m
 
 ### Known limits
 
-* The visit log keeps 40 lines. Oldist lines drop off first.
+* The visit log keeps 40 lines. Oldest lines drop off first.
 * Transfer cannot leave the region
 * Scan stays on the parcel the Panel is rezzed on. A one-parcel region is covered. It does not cross parcel lines.
 * No object return
 * Lockdown is not on Linden Home
-
-**[WD] Secure**
-
-* [Home](Home)
-* [Quick Start](Quick-Start)
-* [Owner Guide](Owner-Guide)
-* [Updater](Updater)
-* [Changelog](Changelog)
-* [FAQ](FAQ)
