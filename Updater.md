@@ -1,6 +1,6 @@
 This object updates an existing [WD] Secure panel. It is not the panel.
 
-Object name: **[WD] Secure - Updater 1.5.4**
+Object name: **[WD] Secure - Updater 1.5.5**
 
 ## How to use it
 
@@ -53,12 +53,3 @@ If it cannot find a panel, the menu still opens. Tap Help. Move the Updater clos
 ## What you will see
 
 A short particle stream toward the panel, then Loading lines, then sent Lo / Hi / Frame / HUD lines, then this object is gone. Keep a copy of the Updater in inventory.
-
-**[WD] Secure**
-
-* [Home](Home)
-* [Quick Start](Quick-Start)
-* [Owner Guide](Owner-Guide)
-* [Updater](Updater)
-* [Changelog](Changelog)
-* [FAQ](FAQ)
