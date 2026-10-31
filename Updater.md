@@ -20,16 +20,7 @@ Pick only the one you want to update.
 
 ## What it updates
 
-It loads these scripts if the panel is old:
-
-* Engine
-* Text
-* Console
-* Access
-* Check
-* Visits
-* Options
-* Version
+It loads the newest scripts if the panel is old.
 
 It also sends these objects if they are in the Updater:
 
