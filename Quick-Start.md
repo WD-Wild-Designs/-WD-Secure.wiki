@@ -8,7 +8,7 @@ Rez a **[WD] Secure** Panel on land you own.
 
 If the parcel is group owned, set the object to that group.
 
-🔴 **Do not deed it to the group.** 🔴
+Do not deed it for normal use. Deed only when the land is group owned and you turn Land Ban on. Then the panel must be deeded to that group, or the ban list write will fail. Avatar-owned land never needs a deed. Linden Home has no land ban.
 
 Touch the unit. The main menu opens.
 
@@ -35,9 +35,9 @@ Until you have one zone, the system does not watch anyone.
 
 Do not make a new zone while the panel is between 400 m and 2000 m. Use the ground, or 2000 m and above.
 
-**Mainland Open Air Space**
+**Open Airspace**
 
-On by default. The panel does not scan 400 m to 2000 m, so flyers can pass. Turn it off in Options if you want that air scanned.
+On by default on mainland. The panel does not scan 400 m to 2000 m, so flyers can pass. Buttons in Options are **Open Airspace** and **Close Airspace**. Private estates do not need it.
 
 ## 3. Arm it
 
@@ -72,6 +72,8 @@ When someone not on a list walks into a zone, the owner gets a box:
 * **Temp Visitor** = they may stay until midnight SLT. They can leave and come back that same day. Remove them under Access if you want them gone sooner
 * **Restricted** = they are sent away now and stay blocked until you take them off Restricted
 
+During Lockdown there is no arrival box. People who are not on your lists are removed at once.
+
 Enter and leave notes look like this. They do not start with the product name:
 
 Display Name (username) has entered [zone].
@@ -92,7 +94,9 @@ On Options. Owner only. Wear **[WD] Secure: Owner HUD** on this region. Touch it
 
 **Update**
 
-On the main menu, not the HUD. Owner and Leader. Owners get a shop teleport if the unit is behind.
+On the main menu, not the HUD. Owner and Leader. Owners get a shop teleport if the unit is behind. Shop: Mordreds Crossing 200/113/2051.
+
+To open the shop link in a new tab: Ctrl + click (Cmd + click on a Mac), or middle-click.
 
 **Transfer**
 
@@ -104,7 +108,7 @@ Last button on each menu. Opens this wiki. It does not print a guide in local ch
 
 **Lockdown**
 
-Mainland and private estate only. It locks the parcel to people already on your lists. Everyone else is sent away and added to Restricted. On mainland, Open Air Space stays on, so flyers between 400 m and 2000 m can still pass. Use Arm for daily protection.
+Mainland and private estate only. It locks the parcel to people already on your lists. Everyone else is sent away and added to Restricted. No arrival box. On mainland, Open Airspace stays on, so flyers between 400 m and 2000 m can still pass. Use Arm for daily protection.
 
 **Linden Home**
 

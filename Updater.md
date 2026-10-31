@@ -1,11 +1,11 @@
 This object updates an existing [WD] Secure panel. It is not the panel.
 
-Object name: **[WD] Secure - Updater 1.5.5**
+Object name: **[WD] Secure - Updater 1.5.6**
 
 ## How to use it
 
 1. Rez this Updater on the ground in the same region as your panel. **Do not wear it.**
-2. You and the panel must be the same owner. Do not deed the panel.
+2. You and the panel must be the same owner. Do not deed the panel for normal use. Deed only when the land is group owned and you turn Land Ban on.
 3. Touch the Updater.
 4. Pick the panel that needs the update. Tap Help if you want the notecard again.
 5. Stay in the region while it works.
@@ -18,34 +18,35 @@ Read the version on the button before you tap it.
 
 Pick only the one you want to update.
 
-## Scripts it updates
+## What it updates
 
-- WD_Secure_Access.lsl
-- WD_Secure_Airspace.lsl
-- WD_Secure_Check.lsl
-- WD_Secure_Console.lsl
-- WD_Secure_Engine.lsl
-- WD_Secure_Options.lsl
-- WD_Secure_Text.lsl
-- WD_Secure_Version.lsl
-- WD_Secure_Visits.lsl
+It loads these scripts if the panel is old:
 
-## What objects it deletes and loads the updated version objects
+* Engine
+* Text
+* Console
+* Access
+* Check
+* Visits
+* Options
+* Version
 
-- WD Zone Lo
-- WD Zone Hi
-- WD Zone Frame
-- [WD] Secure: Owner HUD
+It also sends these objects if they are in the Updater:
+
+* WD Zone Lo
+* WD Zone Hi
+* WD Zone Frame
+* [WD] Secure: Owner HUD
 
 It does not send random extra files.
 
 ## What it does
 
-- Loads those scripts if the panel is old
-- Removes stored objects in the scripted prim (markers and HUDs only, not scripts)
-- Sends fresh Lo, Hi, Frame, and Owner HUD objects if they are missing
-- Lists, zones, and the visitor log stay
-- This Updater deletes itself when it is done
+* Loads those scripts if the panel is old
+* Removes stored objects in the scripted prim (markers and HUDs only, not scripts)
+* Sends fresh Lo, Hi, Frame, and Owner HUD objects if they are missing
+* Lists, zones, and the visitor log stay
+* This Updater deletes itself when it is done
 
 If the panel is already current, and it already has markers and the Owner HUD, you get a local line that it is up to date. This Updater still deletes itself.
 

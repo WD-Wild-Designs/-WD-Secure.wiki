@@ -34,11 +34,11 @@ The panel is ready to rez. You do not put scripts together.
 * Scripts: Copy / No Modify / No Transfer
 * Owner HUD: Copy / No Modify / No Transfer
 
-Do not deed the unit to a group. Set it to the parcel group only.
+Do not deed the unit to a group for normal use. Set it to the parcel group only. Deed only when the land is group owned and you turn Land Ban on. Then the panel must be deeded to that group, or the ban list write will fail. Avatar-owned land never needs a deed. Linden Home has no land ban.
 
 **Already inside the panel**
 
-* Engine, Text, Console, Access, Check, Visits, and Options
+* Engine, Text, Console, Access, Check, Visits, Options, and Airspace
 * WD Zone Lo, WD Zone Hi, and WD Zone Frame
 * [WD] Secure: Owner HUD
 
@@ -57,7 +57,7 @@ Owner HUD only.
 ## 3. First setup
 
 1) Rez [WD] Secure on land you own, or land your group can eject from.
-2) If the parcel is group owned, set the object to that group. Do not deed it.
+2) If the parcel is group owned, set the object to that group. Do not deed it unless you use Land Ban (see Options).
 3) Touch it. The main menu opens.
 4) Open Zones and add at least one zone.
 5) You do not add yourself. The owner is always in charge.
@@ -146,7 +146,9 @@ Enter and leave notes can still print to staff on the parcel. Removal is off. Vi
 
 This locks the parcel so only people already on your lists may stay. Everyone else is sent away and added to Restricted. Not on Linden Home.
 
-On mainland, Open Air Space stays on during Lockdown. Flyers between 400 m and 2000 m can still pass. The parcel below stays locked to people on your lists.
+There is no arrival box during Lockdown. People are removed at once.
+
+On mainland, Open Airspace stays on during Lockdown. Flyers between 400 m and 2000 m can still pass. The parcel below stays locked to people on your lists.
 
 1) Tap Lockdown.
 2) Read the confirm box.
@@ -171,10 +173,11 @@ Owner and Leaders only. The page changes to match the land.
 
 * Warn: current seconds
 * Remove: Eject, Teleport home, or Linden Homes Rule
-* Hover and Visible: ON or OFF
-* Parcel ban: ON, OFF, or Linden Homes Rule
-* Group tag: Visitor, Director, Leader, or Off
-* Open Air Space: ON by default on mainland. Off means the panel scans 400 m to 2000 m too.
+* Hovertext: ON or OFF
+* Indicator: ON or OFF
+* Parcel Ban: ON, OFF, or Linden Homes Rule
+* Group Tag: Visitor, Director, Leader, or Off
+* Open Airspace for Flyers: ON by default on mainland. Off means the panel scans 400 m to 2000 m too.
 
 **Buttons**
 
@@ -182,13 +185,27 @@ Owner and Leaders only. The page changes to match the land.
 * Use Eject / Use TP Home (not on Linden Home)
 * Land Ban On / Land Ban Off (not on Linden Home)
 * Hover On / Hover Off
-* Invisible / Visible
-* Open Air Off / Open Air On (mainland only)
+* Invisible / Visible (the small indicator only)
+* Open Airspace / Close Airspace (mainland)
 * Group Tag (owner only). Cycles Visitor, Director, Leader, Off
 * Get HUD (owner only)
 * Transfer
 * Help
 * Back
+
+**Land Ban On**
+
+Land Ban On asks Yes or No. Land Ban writes to the parcel ban list. If the parcel is group owned, this panel must be deeded to that group or the ban list write will fail. People are still ejected and added to Restricted. Avatar-owned land never needs a deed. Linden Home has no land ban.
+
+**Open Airspace**
+
+Open Airspace is a mainland feature. Default ON. The panel does not scan 400 m to 2000 m, so flyers can pass. Buttons are **Open Airspace** and **Close Airspace**. Private estates do not need it. On Linden Home this band stays hard locked.
+
+On mainland and Linden Home only, a flyer in that band can get this local message:
+
+"This land is protected by [WD] Secure. You are free to fly through this parcel between 400 m and 2000 m. Open Airspace was made for flyers so ban lines can come down. Brought to you by Wild Designs."
+
+Private estates stay silent.
 
 Visits and Update are on the main menu, not here.
 
@@ -237,9 +254,9 @@ When Save works you get:
 * Watch already ignores that airspace.
 * Old zones are not deleted.
 
-**Mainland Open Air Space**
+**Mainland Open Airspace**
 
-On by default. The panel does not scan 400 m to 2000 m. Flyers can pass. Turn it off in Options if you want that air scanned. It stays on during Lockdown.
+On by default. The panel does not scan 400 m to 2000 m. Flyers can pass. Tap Close Airspace in Options if you want that air scanned. It stays on during Lockdown.
 
 ## 9. Access
 
@@ -309,6 +326,8 @@ When the system is Armed and someone not on a list enters a zone, only the owner
 * Temp Visitor = stay until midnight SLT
 * Restricted = send them away now and keep them on Restricted
 
+During Lockdown there is no arrival box. People who are not on your lists are removed at once.
+
 The stranger gets a warning IM. It names the parcel and the seconds left, unless Lockdown is on.
 
 If they are already Restricted, the IM says they are not permitted on that parcel and will be removed if they enter again.
@@ -337,7 +356,7 @@ IM only, to the person who is not allowed.
 
 **Arrival**
 
-Owner box, grid-wide.
+Owner box, grid-wide. Not during Lockdown.
 
 ## 13. Hover text
 
@@ -357,7 +376,7 @@ Color:
 
 If an update is ready the hover line also says [Update Required!].
 
-Hover Off clears the text after the menu closes. Invisible makes the panel body see-through. Hover can still show.
+Hover Off clears the text after the menu closes. Invisible / Visible controls the small indicator only. Hover can still show.
 
 On Linden Home, hover shows for about 20 seconds after you click the panel.
 
@@ -406,9 +425,11 @@ Yours: # [Current]
 
 or Yours: # [Needs Update]
 
-If the panel is behind, the owner also gets a shop maps line and a teleport window to Mordreds Crossing 195/112/2051. A Leader is asked to tell the owner.
+If the panel is behind, the owner also gets a shop maps line and a teleport window to Mordreds Crossing 200/113/2051. A Leader is asked to tell the owner.
 
-The panel also checks about every 3 hours. Hover turns red when a newer release exists.
+To open the shop link in a new tab: Ctrl + click (Cmd + click on a Mac), or middle-click.
+
+The panel also checks for updates on its own. Hover turns red when a newer release exists.
 
 ## 18. Transfer
 
@@ -434,7 +455,7 @@ Must be the same owner as the [WD] Secure Panel. Do not deed the Updater.
 
 ## 20. Colors and rights
 
-The indicator is a small light on the panel. It is the only part that changes color. Please Note: If you have made the indicator invisible, you won't see the color.
+The indicator is a small light on the panel. It is the only part that changes color. If you have made the indicator invisible, you will not see the color.
 
 * Red = Disarmed
 * Green = Armed

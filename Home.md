@@ -1,6 +1,4 @@
-# [WD] Secure
-
-Current release:<br> :green_circle: **v1.5.5** :green_circle:
+Current release:<br> :green_circle: **v1.5.6** :green_circle:
 
 [WD] Secure watches your land. It can tell if you are on Linden Home. On Linden Home it turns off tools that would break Linden Home rules. On mainland and private estate, every tool is available. It does not read private estate rules.
 
@@ -20,6 +18,12 @@ Affordable Quality Furniture, Decor and Gadgets.
 4) [Changelog](Changelog)
 5) [FAQ](FAQ)
 
+## Shop
+
+In-world shop: [Mordreds Crossing 200/113/2051](https://maps.secondlife.com/secondlife/Mordreds%20Crossing/200/113/2051)
+
+To open the shop link in a new tab: Ctrl + click (Cmd + click on a Mac), or middle-click.
+
 ## Permissions
 
 |  | Copy | Modify | Transfer |
@@ -28,7 +32,7 @@ Affordable Quality Furniture, Decor and Gadgets.
 | Scripts | :green_circle: | :x: | :x: |
 | Owner HUD | :green_circle: | :x: | :x: |
 
-Do not deed the panel to a group. Set it to the parcel group only.
+Do not deed the panel for normal use. Set it to the parcel group only. Deed only when the land is group owned and you turn Land Ban on. Avatar-owned land never needs a deed. Linden Home has no land ban.
 
 ## Object / chat label
 
@@ -42,4 +46,4 @@ Do not deed the panel to a group. Set it to the parcel group only.
 * Lockdown is not on Linden Homes.
 * The parcel ban list is never used on Linden Homes.
 * New zones cannot be made between 400 m and 2000 m on Linden Homes.
-* Mainland Open Air Space is on by default. Flyers between 400 m and 2000 m can pass. Turn it off in Options.
+* Open Airspace is on by default on mainland. Flyers between 400 m and 2000 m can pass. Turn it off in Options with Close Airspace.
